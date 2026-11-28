@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "platform": "Epic Games Store Windows",
+  "game_build": 691,
+  "archive": "狮子之歌_子非鱼汉化1.0.zip",
+  "archive_sha256": "0ba072fc3e17eec831a8c7273e50facd9b60edf77b7f4f9d3dc1eae8078c2f5d",
+  "delta_count": 99,
+  "zip_crc_and_manifest": "passed",
+  "rebuild_exact_hashes": "passed",
+  "install": "passed",
+  "repeated_install": "passed",
+  "upgrade_replay": "passed",
+  "uninstall": "passed",
+  "bad_delta_rejected": "passed",
+  "incompatible_original_rejected": "passed",
+  "main_menu": "observed",
+  "remaining_gameplay": "pending"
+}

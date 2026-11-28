@@ -1,0 +1,21 @@
+{
+  "launch_mode": "original_exe",
+  "version": "1.0",
+  "repository": "zfyu222/the-lions-song",
+  "chinese_name": "狮子之歌",
+  "english_name": "The Lion’s Song",
+  "release_date": "2026-11-28",
+  "steam_url": "https://store.steampowered.com/app/437160/",
+  "mirror_url": "https://pan.baidu.com/s/5OzG8yYVD1JD9UTDd34RYlA",
+  "share_name": "the-lions-song",
+  "exe": "TLS.exe",
+  "exe_sha256": "22293d70520138d8c7ff2e13979dc74e3643b66a1ca4dda860d4a19daf2f6cc7",
+  "game_version": "Build 691",
+  "platform": "Epic Games Store Windows",
+  "introduction": "《狮子之歌》是一款以 20 世纪初的奥地利为背景的点击式叙事冒险。玩家走进四位主角的故事，点击探索场景、与人物交谈并作出选择。不同章节中的人物与情节彼此呼应，已发现的联系可以在关联图鉴中回顾。",
+  "install": "退出游戏，将补丁解压到 TLS.exe 所在目录，双击「安装汉化.cmd」。",
+  "upgrade": "退出游戏，覆盖解压新版补丁后双击「安装汉化.cmd」。",
+  "uninstall": "退出游戏，双击「卸载汉化.cmd」。",
+  "coverage": "四章剧情、界面、菜单和字幕，以及主标题、章节标题、招牌和报纸等部分贴图文字。安装后从 Epic 启动或运行 TLS.exe，游戏语言选择 English（英语）。",
+  "changes": "首次发布。"
+}

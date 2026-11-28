@@ -1,0 +1,3135 @@
+{
+  "schema": 2,
+  "csv_sha256": "47283ac5ad0daa673f3179a4f6beccdbfc10d8fab1507a6e9c93699324d9139e",
+  "records": 64,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+      "region_id": "confirmed-6b306a844cdadaa7-0",
+      "box": [
+        157.092,
+        60.72,
+        552.045,
+        121.072
+      ],
+      "sources": [
+        {
+          "path": "all_newgame_warning.base.bundle--TEX-686d4038-0000.png",
+          "file_sha256": "e1ef761b38becc35186fd3fa27492944923d93556d5086a1475b12cfa3cdb83e",
+          "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "all_newgame_warning.base.bundle",
+            "kind": "TEX",
+            "resource": "686d4038",
+            "frame": 0
+          }
+        },
+        {
+          "path": "connectivity_screen.base.bundle--TEX-e8578228-0000.png",
+          "file_sha256": "e1ef761b38becc35186fd3fa27492944923d93556d5086a1475b12cfa3cdb83e",
+          "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "connectivity_screen.base.bundle",
+            "kind": "TEX",
+            "resource": "e8578228",
+            "frame": 0
+          }
+        },
+        {
+          "path": "ingame_options.base.bundle--TEX-06c201b1-0000.png",
+          "file_sha256": "e1ef761b38becc35186fd3fa27492944923d93556d5086a1475b12cfa3cdb83e",
+          "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "ingame_options.base.bundle",
+            "kind": "TEX",
+            "resource": "06c201b1",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode1.base.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "e1ef761b38becc35186fd3fa27492944923d93556d5086a1475b12cfa3cdb83e",
+          "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode1.base.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode2.base.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "e1ef761b38becc35186fd3fa27492944923d93556d5086a1475b12cfa3cdb83e",
+          "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode2.base.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode3.base.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "e1ef761b38becc35186fd3fa27492944923d93556d5086a1475b12cfa3cdb83e",
+          "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode3.base.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode4.base.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "e1ef761b38becc35186fd3fa27492944923d93556d5086a1475b12cfa3cdb83e",
+          "image_id": "6b306a844cdadaa7cd4699f0dc54471eb8b06ae48ba3d062b2853fec94a077ae",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode4.base.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\98.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+      "region_id": "confirmed-dc2d6bb2dc97a31c-0",
+      "box": [
+        128.934,
+        60.72,
+        581.685,
+        121.072
+      ],
+      "sources": [
+        {
+          "path": "all_newgame_warning.en.bundle--TEX-686d4038-0000.png",
+          "file_sha256": "d21771d9fd2b29323f81dc78d984f6e7ebc2e6199d5cc762a33a4395dfceb649",
+          "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "all_newgame_warning.en.bundle",
+            "kind": "TEX",
+            "resource": "686d4038",
+            "frame": 0
+          }
+        },
+        {
+          "path": "connectivity_screen.en.bundle--TEX-e8578228-0000.png",
+          "file_sha256": "d21771d9fd2b29323f81dc78d984f6e7ebc2e6199d5cc762a33a4395dfceb649",
+          "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "connectivity_screen.en.bundle",
+            "kind": "TEX",
+            "resource": "e8578228",
+            "frame": 0
+          }
+        },
+        {
+          "path": "ingame_options.en.bundle--TEX-06c201b1-0000.png",
+          "file_sha256": "d21771d9fd2b29323f81dc78d984f6e7ebc2e6199d5cc762a33a4395dfceb649",
+          "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "ingame_options.en.bundle",
+            "kind": "TEX",
+            "resource": "06c201b1",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode1.en.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "d21771d9fd2b29323f81dc78d984f6e7ebc2e6199d5cc762a33a4395dfceb649",
+          "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode1.en.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode2.en.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "d21771d9fd2b29323f81dc78d984f6e7ebc2e6199d5cc762a33a4395dfceb649",
+          "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode2.en.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode3.en.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "d21771d9fd2b29323f81dc78d984f6e7ebc2e6199d5cc762a33a4395dfceb649",
+          "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode3.en.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode4.en.bundle--TEX-6ebc2db3-0000.png",
+          "file_sha256": "d21771d9fd2b29323f81dc78d984f6e7ebc2e6199d5cc762a33a4395dfceb649",
+          "image_id": "dc2d6bb2dc97a31c3518d3f66c760b50ee4bc815adf036854f95764603880e55",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode4.en.bundle",
+            "kind": "TEX",
+            "resource": "6ebc2db3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\100.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "bed079721868c03c6b7a01f85a256e17dead25a9b75a811d62acf0da5ea74173",
+      "region_id": "confirmed-bed079721868c03c-0",
+      "box": [
+        232.407,
+        41.7,
+        281.945,
+        56.4
+      ],
+      "sources": [
+        {
+          "path": "connections_ep1.base.bundle--TEX-568367b9-0000.png",
+          "file_sha256": "32c0dd63e0d19865a66cee494fe162d05e21436183eb32ed14a0e346cccffdaf",
+          "image_id": "bed079721868c03c6b7a01f85a256e17dead25a9b75a811d62acf0da5ea74173",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep1.base.bundle",
+            "kind": "TEX",
+            "resource": "568367b9",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\59.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "bed079721868c03c6b7a01f85a256e17dead25a9b75a811d62acf0da5ea74173",
+      "region_id": "confirmed-bed079721868c03c-1",
+      "box": [
+        199.733,
+        56.7,
+        310.93,
+        78.0
+      ],
+      "sources": [
+        {
+          "path": "connections_ep1.base.bundle--TEX-568367b9-0000.png",
+          "file_sha256": "32c0dd63e0d19865a66cee494fe162d05e21436183eb32ed14a0e346cccffdaf",
+          "image_id": "bed079721868c03c6b7a01f85a256e17dead25a9b75a811d62acf0da5ea74173",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep1.base.bundle",
+            "kind": "TEX",
+            "resource": "568367b9",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\59.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "34b7bae2a7995f24c1064e64ec936e5944dbc0092dcd174a35711ef2a145a55a",
+      "region_id": "confirmed-34b7bae2a7995f24-0",
+      "box": [
+        232.407,
+        41.7,
+        281.945,
+        56.4
+      ],
+      "sources": [
+        {
+          "path": "connections_ep2.base.bundle--TEX-c802d7c2-0000.png",
+          "file_sha256": "29d23f53bed732d7f208d06a2133d2726ea21ab566bbd4aef8f878b1d97c3a14",
+          "image_id": "34b7bae2a7995f24c1064e64ec936e5944dbc0092dcd174a35711ef2a145a55a",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep2.base.bundle",
+            "kind": "TEX",
+            "resource": "c802d7c2",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\1.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "34b7bae2a7995f24c1064e64ec936e5944dbc0092dcd174a35711ef2a145a55a",
+      "region_id": "confirmed-34b7bae2a7995f24-1",
+      "box": [
+        189.193,
+        56.7,
+        318.308,
+        76.2
+      ],
+      "sources": [
+        {
+          "path": "connections_ep2.base.bundle--TEX-c802d7c2-0000.png",
+          "file_sha256": "29d23f53bed732d7f208d06a2133d2726ea21ab566bbd4aef8f878b1d97c3a14",
+          "image_id": "34b7bae2a7995f24c1064e64ec936e5944dbc0092dcd174a35711ef2a145a55a",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep2.base.bundle",
+            "kind": "TEX",
+            "resource": "c802d7c2",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\1.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "92ae8d8fcafbe44d194f69d23960af5f84c01c7a6dcbb7f0b3220bc8f2806279",
+      "region_id": "confirmed-92ae8d8fcafbe44d-0",
+      "box": [
+        232.407,
+        41.7,
+        282.472,
+        56.1
+      ],
+      "sources": [
+        {
+          "path": "connections_ep3.base.bundle--TEX-3751cfb3-0000.png",
+          "file_sha256": "bdea51bf425490bd2d232383b47ec5fd3ba69fcc6d7e4da434075196bf17e8eb",
+          "image_id": "92ae8d8fcafbe44d194f69d23960af5f84c01c7a6dcbb7f0b3220bc8f2806279",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep3.base.bundle",
+            "kind": "TEX",
+            "resource": "3751cfb3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\39.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "92ae8d8fcafbe44d194f69d23960af5f84c01c7a6dcbb7f0b3220bc8f2806279",
+      "region_id": "confirmed-92ae8d8fcafbe44d-1",
+      "box": [
+        184.977,
+        56.7,
+        324.105,
+        76.5
+      ],
+      "sources": [
+        {
+          "path": "connections_ep3.base.bundle--TEX-3751cfb3-0000.png",
+          "file_sha256": "bdea51bf425490bd2d232383b47ec5fd3ba69fcc6d7e4da434075196bf17e8eb",
+          "image_id": "92ae8d8fcafbe44d194f69d23960af5f84c01c7a6dcbb7f0b3220bc8f2806279",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep3.base.bundle",
+            "kind": "TEX",
+            "resource": "3751cfb3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\39.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "b045c7c1cb74748ee7ea70312b34833a8a10ed368f97db0a2aac79c40dd55b13",
+      "region_id": "confirmed-b045c7c1cb74748e-0",
+      "box": [
+        232.407,
+        41.7,
+        281.945,
+        56.4
+      ],
+      "sources": [
+        {
+          "path": "connections_ep4.base.bundle--TEX-0b172bb4-0000.png",
+          "file_sha256": "bc58537d0f09d2ae27dcf0e811008b269119f0bd4861e6bc1c690d0948ff2282",
+          "image_id": "b045c7c1cb74748ee7ea70312b34833a8a10ed368f97db0a2aac79c40dd55b13",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep4.base.bundle",
+            "kind": "TEX",
+            "resource": "0b172bb4",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\51.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "b045c7c1cb74748ee7ea70312b34833a8a10ed368f97db0a2aac79c40dd55b13",
+      "region_id": "confirmed-b045c7c1cb74748e-1",
+      "box": [
+        205.53,
+        56.7,
+        303.025,
+        76.8
+      ],
+      "sources": [
+        {
+          "path": "connections_ep4.base.bundle--TEX-0b172bb4-0000.png",
+          "file_sha256": "bc58537d0f09d2ae27dcf0e811008b269119f0bd4861e6bc1c690d0948ff2282",
+          "image_id": "b045c7c1cb74748ee7ea70312b34833a8a10ed368f97db0a2aac79c40dd55b13",
+          "width": 527,
+          "height": 300,
+          "provenance": {
+            "bundle": "connections_ep4.base.bundle",
+            "kind": "TEX",
+            "resource": "0b172bb4",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\51.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "655e1c6e3681a1a40e384f5335ed1572bf267cb778399cc95ed893f4c064b779",
+      "region_id": "confirmed-655e1c6e3681a1a4-0",
+      "box": [
+        566.28,
+        59.1,
+        817.74,
+        81.6
+      ],
+      "sources": [
+        {
+          "path": "crossover_cafe.base.bundle--TEX-c00e4776-0000.png",
+          "file_sha256": "9668221428c6826bf46d423ad01729b18ef55412ad5f59ed27c5c1ab9cf7434e",
+          "image_id": "655e1c6e3681a1a40e384f5335ed1572bf267cb778399cc95ed893f4c064b779",
+          "width": 990,
+          "height": 300,
+          "provenance": {
+            "bundle": "crossover_cafe.base.bundle",
+            "kind": "TEX",
+            "resource": "c00e4776",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "右侧玻璃上是从室内看见的镜像招牌，墙面海报小字有部分未辨清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\20.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "2c08f9814db49a62405e2c071d86e307f0be9cfdd40c3cf9e408c756ecdd4d35",
+      "region_id": "confirmed-2c08f9814db49a62-0",
+      "box": [
+        68.094,
+        4.554,
+        122.026,
+        20.922
+      ],
+      "sources": [
+        {
+          "path": "crossover_map.base.bundle--TEX-79828279-0000.png",
+          "file_sha256": "87dacbf256483dcd8036204e594cd0b58b9866382e49c4641135a32faa5bebe8",
+          "image_id": "2c08f9814db49a62405e2c071d86e307f0be9cfdd40c3cf9e408c756ecdd4d35",
+          "width": 194,
+          "height": 66,
+          "provenance": {
+            "bundle": "crossover_map.base.bundle",
+            "kind": "TEX",
+            "resource": "79828279",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在原图上可辨认的标题或标牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\85.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "2c08f9814db49a62405e2c071d86e307f0be9cfdd40c3cf9e408c756ecdd4d35",
+      "region_id": "confirmed-2c08f9814db49a62-1",
+      "box": [
+        59.946,
+        30.756,
+        131.338,
+        39.204
+      ],
+      "sources": [
+        {
+          "path": "crossover_map.base.bundle--TEX-79828279-0000.png",
+          "file_sha256": "87dacbf256483dcd8036204e594cd0b58b9866382e49c4641135a32faa5bebe8",
+          "image_id": "2c08f9814db49a62405e2c071d86e307f0be9cfdd40c3cf9e408c756ecdd4d35",
+          "width": 194,
+          "height": 66,
+          "provenance": {
+            "bundle": "crossover_map.base.bundle",
+            "kind": "TEX",
+            "resource": "79828279",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在原图上可辨认的标题或标牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\85.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "b155f67513aba296d3e15be361a4fa15c124d30e73001ae691cc40b912c4625e",
+      "region_id": "confirmed-b155f67513aba296-0",
+      "box": [
+        49.152,
+        14.1,
+        203.776,
+        42.9
+      ],
+      "sources": [
+        {
+          "path": "crossover_sidestreet.base.bundle--TEX-4906a03a-0000.png",
+          "file_sha256": "b083c7e7b3c7c44c312ce1c876bf99a81d34646ea53d0953fd8b28eeddcb4685",
+          "image_id": "b155f67513aba296d3e15be361a4fa15c124d30e73001ae691cc40b912c4625e",
+          "width": 1024,
+          "height": 300,
+          "provenance": {
+            "bundle": "crossover_sidestreet.base.bundle",
+            "kind": "TEX",
+            "resource": "4906a03a",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\54.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+      "region_id": "confirmed-a8cf628126071890-0",
+      "box": [
+        345.088,
+        49.5,
+        615.424,
+        73.5
+      ],
+      "sources": [
+        {
+          "path": "crossover_sidestreet.base.bundle--TEX-9f19ee71-0000.png",
+          "file_sha256": "7398df8f4ff46e60381507829c774a66d15d883a31505282a881aaeea2c71513",
+          "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+          "width": 1024,
+          "height": 300,
+          "provenance": {
+            "bundle": "crossover_sidestreet.base.bundle",
+            "kind": "TEX",
+            "resource": "9f19ee71",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大后可读店面主招牌和甜点类目，橱窗里斜排的小字有部分没辨清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\46.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+      "region_id": "confirmed-a8cf628126071890-1",
+      "box": [
+        624.64,
+        26.7,
+        719.872,
+        57.6
+      ],
+      "sources": [
+        {
+          "path": "crossover_sidestreet.base.bundle--TEX-9f19ee71-0000.png",
+          "file_sha256": "7398df8f4ff46e60381507829c774a66d15d883a31505282a881aaeea2c71513",
+          "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+          "width": 1024,
+          "height": 300,
+          "provenance": {
+            "bundle": "crossover_sidestreet.base.bundle",
+            "kind": "TEX",
+            "resource": "9f19ee71",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大后可读店面主招牌和甜点类目，橱窗里斜排的小字有部分没辨清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\46.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+      "region_id": "confirmed-a8cf628126071890-2",
+      "box": [
+        721.92,
+        27.6,
+        849.92,
+        49.5
+      ],
+      "sources": [
+        {
+          "path": "crossover_sidestreet.base.bundle--TEX-9f19ee71-0000.png",
+          "file_sha256": "7398df8f4ff46e60381507829c774a66d15d883a31505282a881aaeea2c71513",
+          "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+          "width": 1024,
+          "height": 300,
+          "provenance": {
+            "bundle": "crossover_sidestreet.base.bundle",
+            "kind": "TEX",
+            "resource": "9f19ee71",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大后可读店面主招牌和甜点类目，橱窗里斜排的小字有部分没辨清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\46.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+      "region_id": "confirmed-a8cf628126071890-3",
+      "box": [
+        865.28,
+        27.0,
+        923.648,
+        58.2
+      ],
+      "sources": [
+        {
+          "path": "crossover_sidestreet.base.bundle--TEX-9f19ee71-0000.png",
+          "file_sha256": "7398df8f4ff46e60381507829c774a66d15d883a31505282a881aaeea2c71513",
+          "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+          "width": 1024,
+          "height": 300,
+          "provenance": {
+            "bundle": "crossover_sidestreet.base.bundle",
+            "kind": "TEX",
+            "resource": "9f19ee71",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大后可读店面主招牌和甜点类目，橱窗里斜排的小字有部分没辨清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\46.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+      "region_id": "confirmed-a8cf628126071890-4",
+      "box": [
+        373.76,
+        83.4,
+        526.336,
+        95.1
+      ],
+      "sources": [
+        {
+          "path": "crossover_sidestreet.base.bundle--TEX-9f19ee71-0000.png",
+          "file_sha256": "7398df8f4ff46e60381507829c774a66d15d883a31505282a881aaeea2c71513",
+          "image_id": "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+          "width": 1024,
+          "height": 300,
+          "provenance": {
+            "bundle": "crossover_sidestreet.base.bundle",
+            "kind": "TEX",
+            "resource": "9f19ee71",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大后可读店面主招牌和甜点类目，橱窗里斜排的小字有部分没辨清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\46.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "de8400eed3dc6b5096868133817c0622c6d39e9435ec9f7a69a99cb7dea270d8",
+      "region_id": "confirmed-de8400eed3dc6b50-0",
+      "box": [
+        242.97,
+        75.6,
+        274.476,
+        89.4
+      ],
+      "sources": [
+        {
+          "path": "episode1_credits.base.bundle--TEX-72df1296-0000.png",
+          "file_sha256": "0cf4001467f587ba40325bb526e187bf5c680b83701064a0fb00aba1a8e112ce",
+          "image_id": "de8400eed3dc6b5096868133817c0622c6d39e9435ec9f7a69a99cb7dea270d8",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode1_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "72df1296",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "壁上引擎标志可读，附近几块小标牌有缺字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\72.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "6fb2d154fa7200e240a36fe37958a7142158c03376c604571610f935f24710e5",
+      "region_id": "confirmed-6fb2d154fa7200e2-0",
+      "box": [
+        0.0,
+        0.0,
+        141.0,
+        20.296
+      ],
+      "sources": [
+        {
+          "path": "episode1_overlook.base.bundle--TEX-1ca62766-0000.png",
+          "file_sha256": "cf502d831d35a78945ab3be9d90fddccf04c93f875df431aab7ab959f29c6360",
+          "image_id": "6fb2d154fa7200e240a36fe37958a7142158c03376c604571610f935f24710e5",
+          "width": 141,
+          "height": 59,
+          "provenance": {
+            "bundle": "episode1_overlook.base.bundle",
+            "kind": "TEX",
+            "resource": "1ca62766",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\26.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "6fb2d154fa7200e240a36fe37958a7142158c03376c604571610f935f24710e5",
+      "region_id": "confirmed-6fb2d154fa7200e2-1",
+      "box": [
+        23.829,
+        37.583,
+        118.863,
+        48.852
+      ],
+      "sources": [
+        {
+          "path": "episode1_overlook.base.bundle--TEX-1ca62766-0000.png",
+          "file_sha256": "cf502d831d35a78945ab3be9d90fddccf04c93f875df431aab7ab959f29c6360",
+          "image_id": "6fb2d154fa7200e240a36fe37958a7142158c03376c604571610f935f24710e5",
+          "width": 141,
+          "height": 59,
+          "provenance": {
+            "bundle": "episode1_overlook.base.bundle",
+            "kind": "TEX",
+            "resource": "1ca62766",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大原图上可辨认标题或招牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\26.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "9ddd0ebe0aa7fbc42ce1d45d71c89194676d28a4b174bbf92204e8d2542a9330",
+      "region_id": "confirmed-9ddd0ebe0aa7fbc4-0",
+      "box": [
+        40.05,
+        166.5,
+        75.828,
+        186.0
+      ],
+      "sources": [
+        {
+          "path": "episode1_train.base.bundle--TEX-77d0c0ad-0000.png",
+          "file_sha256": "fa1255e172a2edee97a4afa7d62143db1f8164146c17b4d875b9c22c8a761dc2",
+          "image_id": "9ddd0ebe0aa7fbc42ce1d45d71c89194676d28a4b174bbf92204e8d2542a9330",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode1_train.base.bundle",
+            "kind": "TEX",
+            "resource": "77d0c0ad",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "车厢左侧可读三个拉丁大写字母。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\07e699c7a22ee0ee8e8f94b6ad6d36a52902bbb0213ef312530b3e4041150604\\99.png",
+        "package_hash": "179074a94a4f4c2d0f560abbec4f052e9b8b7c730942ea24dacb1b1e197c8e44"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "b2e19a937d3ad89cd1025cfc86e22cadb130ad38e603ae5a83c588bff95026e2",
+      "region_id": "confirmed-b2e19a937d3ad89c-0",
+      "box": [
+        243.504,
+        143.4,
+        277.146,
+        159.6
+      ],
+      "sources": [
+        {
+          "path": "episode2_platform.base.bundle--TEX-4259e919-0000.png",
+          "file_sha256": "5f96d94f0507c7330dee27ded377f132cacf4fa9fda4e16e3dce4a9c08ec61e6",
+          "image_id": "b2e19a937d3ad89cd1025cfc86e22cadb130ad38e603ae5a83c588bff95026e2",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode2_platform.base.bundle",
+            "kind": "TEX",
+            "resource": "4259e919",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9e98b86b6b6a2df99d012e76d86712658c9bcaf1ed2aad4cc2ece590bf6be2f1\\100.png",
+        "package_hash": "3738bf08c7fa31684d51ecd9afa36a598ea54909f7c80ffb030bfdce41198230"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "a8bb74b23dced51956dfa8cfaf66c2eb2b48504cf37a70513f39cefde6d9cb30",
+      "region_id": "confirmed-a8bb74b23dced519-0",
+      "box": [
+        0.0,
+        0.0,
+        139.58,
+        17.595
+      ],
+      "sources": [
+        {
+          "path": "episode2_salon_phase0.base.bundle--TEX-0f78bdcc-0000.png",
+          "file_sha256": "c36c4caaa13ee4174173c434b7d1c6630fd5bba0871c0c171ace60174277963f",
+          "image_id": "a8bb74b23dced51956dfa8cfaf66c2eb2b48504cf37a70513f39cefde6d9cb30",
+          "width": 140,
+          "height": 51,
+          "provenance": {
+            "bundle": "episode2_salon_phase0.base.bundle",
+            "kind": "TEX",
+            "resource": "0f78bdcc",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9e98b86b6b6a2df99d012e76d86712658c9bcaf1ed2aad4cc2ece590bf6be2f1\\51.png",
+        "package_hash": "3738bf08c7fa31684d51ecd9afa36a598ea54909f7c80ffb030bfdce41198230"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "a8bb74b23dced51956dfa8cfaf66c2eb2b48504cf37a70513f39cefde6d9cb30",
+      "region_id": "confirmed-a8bb74b23dced519-1",
+      "box": [
+        16.66,
+        32.487,
+        124.18,
+        42.738
+      ],
+      "sources": [
+        {
+          "path": "episode2_salon_phase0.base.bundle--TEX-0f78bdcc-0000.png",
+          "file_sha256": "c36c4caaa13ee4174173c434b7d1c6630fd5bba0871c0c171ace60174277963f",
+          "image_id": "a8bb74b23dced51956dfa8cfaf66c2eb2b48504cf37a70513f39cefde6d9cb30",
+          "width": 140,
+          "height": 51,
+          "provenance": {
+            "bundle": "episode2_salon_phase0.base.bundle",
+            "kind": "TEX",
+            "resource": "0f78bdcc",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9e98b86b6b6a2df99d012e76d86712658c9bcaf1ed2aad4cc2ece590bf6be2f1\\51.png",
+        "package_hash": "3738bf08c7fa31684d51ecd9afa36a598ea54909f7c80ffb030bfdce41198230"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "a13e95fd8372bdb1d8f6eef734b8b9f9e277f85def5a99bcc758edf2fa07371e",
+      "region_id": "confirmed-a13e95fd8372bdb1-0",
+      "box": [
+        10.73,
+        60.088,
+        257.15,
+        83.62
+      ],
+      "sources": [
+        {
+          "path": "episode3_2_cafe.base.bundle--TEX-bc6794ee-0000.png",
+          "file_sha256": "f7a9511cc70e7e5e9f202484e138c344071de353264360d4d2a7b49de3f59fcd",
+          "image_id": "a13e95fd8372bdb1d8f6eef734b8b9f9e277f85def5a99bcc758edf2fa07371e",
+          "width": 370,
+          "height": 148,
+          "provenance": {
+            "bundle": "episode3_2_cafe.base.bundle",
+            "kind": "TEX",
+            "resource": "bc6794ee",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "玻璃招牌从室内看到两块镜像词。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9e98b86b6b6a2df99d012e76d86712658c9bcaf1ed2aad4cc2ece590bf6be2f1\\42.png",
+        "package_hash": "3738bf08c7fa31684d51ecd9afa36a598ea54909f7c80ffb030bfdce41198230"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "d6aa3f49e3b00a9166df701c1bc81b2cd872fec8f8552c2b1d343b99c3323e1d",
+      "region_id": "confirmed-d6aa3f49e3b00a91-0",
+      "box": [
+        0.0,
+        0.0,
+        139.58,
+        17.595
+      ],
+      "sources": [
+        {
+          "path": "episode3_intro_stairwell.base.bundle--TEX-d0634b15-0000.png",
+          "file_sha256": "84fabb56d662ca0379f58ef0955935f4445f729528fd992c2aeb7ab28a7397b4",
+          "image_id": "d6aa3f49e3b00a9166df701c1bc81b2cd872fec8f8552c2b1d343b99c3323e1d",
+          "width": 140,
+          "height": 51,
+          "provenance": {
+            "bundle": "episode3_intro_stairwell.base.bundle",
+            "kind": "TEX",
+            "resource": "d0634b15",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9e98b86b6b6a2df99d012e76d86712658c9bcaf1ed2aad4cc2ece590bf6be2f1\\81.png",
+        "package_hash": "3738bf08c7fa31684d51ecd9afa36a598ea54909f7c80ffb030bfdce41198230"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "d6aa3f49e3b00a9166df701c1bc81b2cd872fec8f8552c2b1d343b99c3323e1d",
+      "region_id": "confirmed-d6aa3f49e3b00a91-1",
+      "box": [
+        13.3,
+        32.487,
+        121.8,
+        42.738
+      ],
+      "sources": [
+        {
+          "path": "episode3_intro_stairwell.base.bundle--TEX-d0634b15-0000.png",
+          "file_sha256": "84fabb56d662ca0379f58ef0955935f4445f729528fd992c2aeb7ab28a7397b4",
+          "image_id": "d6aa3f49e3b00a9166df701c1bc81b2cd872fec8f8552c2b1d343b99c3323e1d",
+          "width": 140,
+          "height": 51,
+          "provenance": {
+            "bundle": "episode3_intro_stairwell.base.bundle",
+            "kind": "TEX",
+            "resource": "d0634b15",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9e98b86b6b6a2df99d012e76d86712658c9bcaf1ed2aad4cc2ece590bf6be2f1\\81.png",
+        "package_hash": "3738bf08c7fa31684d51ecd9afa36a598ea54909f7c80ffb030bfdce41198230"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "16ffc24284826dcf3069f802d4fcbf887184b664e576bb80688dbf78ad09baaa",
+      "region_id": "confirmed-16ffc24284826dcf-0",
+      "box": [
+        431.472,
+        164.4,
+        465.648,
+        183.3
+      ],
+      "sources": [
+        {
+          "path": "episode3_platform.base.bundle--TEX-7a2fbc58-0000.png",
+          "file_sha256": "63cd74ce10025768dcce005118020bd02fb89d86d047ad1258b963b818672955",
+          "image_id": "16ffc24284826dcf3069f802d4fcbf887184b664e576bb80688dbf78ad09baaa",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode3_platform.base.bundle",
+            "kind": "TEX",
+            "resource": "7a2fbc58",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\99.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "43cfb4c85d19b081e74cab72640b9e5fc5c9cc64bc5692963deeba2bd859c531",
+      "region_id": "confirmed-43cfb4c85d19b081-0",
+      "box": [
+        414.918,
+        21.6,
+        454.434,
+        35.4
+      ],
+      "sources": [
+        {
+          "path": "episode3_staircase.base.bundle--TEX-e2109810-0000.png",
+          "file_sha256": "2a77ea4a16c51517c72f672477637188a778fb95e7a51b97c0a77bd9351bcf01",
+          "image_id": "43cfb4c85d19b081e74cab72640b9e5fc5c9cc64bc5692963deeba2bd859c531",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode3_staircase.base.bundle",
+            "kind": "TEX",
+            "resource": "e2109810",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\100.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "7da5fb94578a64c1de2618a0c1786b7147b5120b3d20a2fb441802e531e82f44",
+      "region_id": "confirmed-7da5fb94578a64c1-0",
+      "box": [
+        93.45,
+        39.3,
+        202.386,
+        54.9
+      ],
+      "sources": [
+        {
+          "path": "episode3_wawra.base.bundle--TEX-34c5b7db-0000.png",
+          "file_sha256": "2a07e69d44eb68623a7449179e9283f1f7e02f5bce9b959422093be51dcadfa0",
+          "image_id": "7da5fb94578a64c1de2618a0c1786b7147b5120b3d20a2fb441802e531e82f44",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode3_wawra.base.bundle",
+            "kind": "TEX",
+            "resource": "34c5b7db",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\37.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "7da5fb94578a64c1de2618a0c1786b7147b5120b3d20a2fb441802e531e82f44",
+      "region_id": "confirmed-7da5fb94578a64c1-1",
+      "box": [
+        85.974,
+        54.3,
+        209.328,
+        67.5
+      ],
+      "sources": [
+        {
+          "path": "episode3_wawra.base.bundle--TEX-34c5b7db-0000.png",
+          "file_sha256": "2a07e69d44eb68623a7449179e9283f1f7e02f5bce9b959422093be51dcadfa0",
+          "image_id": "7da5fb94578a64c1de2618a0c1786b7147b5120b3d20a2fb441802e531e82f44",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode3_wawra.base.bundle",
+            "kind": "TEX",
+            "resource": "34c5b7db",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\37.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "43202f67bc4872f36ddad030f16e9eed36d4b575381a81ee4bf9c00868dca98e",
+      "region_id": "confirmed-43202f67bc4872f3-0",
+      "box": [
+        407.442,
+        27.0,
+        494.484,
+        234.9
+      ],
+      "sources": [
+        {
+          "path": "episode4_0_aisle.base.bundle--TEX-7e8ea3da-0000.png",
+          "file_sha256": "d4775218d69640001fad9e792cbc6840ac33a60e35b3e4e1dbcc686fece702b3",
+          "image_id": "43202f67bc4872f36ddad030f16e9eed36d4b575381a81ee4bf9c00868dca98e",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode4_0_aisle.base.bundle",
+            "kind": "TEX",
+            "resource": "7e8ea3da",
+            "frame": 0
+          }
+        },
+        {
+          "path": "episode4_3_epilogue.base.bundle--TEX-7e8ea3da-0000.png",
+          "file_sha256": "d4775218d69640001fad9e792cbc6840ac33a60e35b3e4e1dbcc686fece702b3",
+          "image_id": "43202f67bc4872f36ddad030f16e9eed36d4b575381a81ee4bf9c00868dca98e",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode4_3_epilogue.base.bundle",
+            "kind": "TEX",
+            "resource": "7e8ea3da",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "版面右侧德文竖排可读，报头和其他栏文字因裁剪与字号留待核查。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\7.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "97868c9689f90ddbf901a5aa0bc6b289417ecfcc303c47e706448524f1acfe96",
+      "region_id": "confirmed-97868c9689f90ddb-0",
+      "box": [
+        0.0,
+        0.0,
+        139.58,
+        17.595
+      ],
+      "sources": [
+        {
+          "path": "episode4_0_compartment.base.bundle--TEX-a9574ace-0000.png",
+          "file_sha256": "ffd8eb21545dd0bcf643f48953d51b9e42e2cb7e22ae8d0fcbebd6f5c4713e97",
+          "image_id": "97868c9689f90ddbf901a5aa0bc6b289417ecfcc303c47e706448524f1acfe96",
+          "width": 140,
+          "height": 51,
+          "provenance": {
+            "bundle": "episode4_0_compartment.base.bundle",
+            "kind": "TEX",
+            "resource": "a9574ace",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\57.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "97868c9689f90ddbf901a5aa0bc6b289417ecfcc303c47e706448524f1acfe96",
+      "region_id": "confirmed-97868c9689f90ddb-1",
+      "box": [
+        21.14,
+        32.538,
+        117.32,
+        42.687
+      ],
+      "sources": [
+        {
+          "path": "episode4_0_compartment.base.bundle--TEX-a9574ace-0000.png",
+          "file_sha256": "ffd8eb21545dd0bcf643f48953d51b9e42e2cb7e22ae8d0fcbebd6f5c4713e97",
+          "image_id": "97868c9689f90ddbf901a5aa0bc6b289417ecfcc303c47e706448524f1acfe96",
+          "width": 140,
+          "height": 51,
+          "provenance": {
+            "bundle": "episode4_0_compartment.base.bundle",
+            "kind": "TEX",
+            "resource": "a9574ace",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\57.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "85ac081f53c38af3703adb24e8f4049a4d7f1d4269a5d236c452371d6d7fd4b0",
+      "region_id": "confirmed-85ac081f53c38af3-0",
+      "box": [
+        48.594,
+        42.6,
+        177.822,
+        110.4
+      ],
+      "sources": [
+        {
+          "path": "episode4_0_newspaper.base.bundle--TEX-3d89a766-0000.png",
+          "file_sha256": "d85305ccc2a2802775308772273ba7f64d083ab11975eaca80d89ebd3246bd54",
+          "image_id": "85ac081f53c38af3703adb24e8f4049a4d7f1d4269a5d236c452371d6d7fd4b0",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode4_0_newspaper.base.bundle",
+            "kind": "TEX",
+            "resource": "3d89a766",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "三处德文标题可读，保留尚未可靠辨认的报纸正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\40.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "85ac081f53c38af3703adb24e8f4049a4d7f1d4269a5d236c452371d6d7fd4b0",
+      "region_id": "confirmed-85ac081f53c38af3-1",
+      "box": [
+        178.89,
+        2.4,
+        362.586,
+        93.6
+      ],
+      "sources": [
+        {
+          "path": "episode4_0_newspaper.base.bundle--TEX-3d89a766-0000.png",
+          "file_sha256": "d85305ccc2a2802775308772273ba7f64d083ab11975eaca80d89ebd3246bd54",
+          "image_id": "85ac081f53c38af3703adb24e8f4049a4d7f1d4269a5d236c452371d6d7fd4b0",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode4_0_newspaper.base.bundle",
+            "kind": "TEX",
+            "resource": "3d89a766",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "三处德文标题可读，保留尚未可靠辨认的报纸正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\40.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "85ac081f53c38af3703adb24e8f4049a4d7f1d4269a5d236c452371d6d7fd4b0",
+      "region_id": "confirmed-85ac081f53c38af3-2",
+      "box": [
+        340.692,
+        156.0,
+        423.996,
+        237.6
+      ],
+      "sources": [
+        {
+          "path": "episode4_0_newspaper.base.bundle--TEX-3d89a766-0000.png",
+          "file_sha256": "d85305ccc2a2802775308772273ba7f64d083ab11975eaca80d89ebd3246bd54",
+          "image_id": "85ac081f53c38af3703adb24e8f4049a4d7f1d4269a5d236c452371d6d7fd4b0",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode4_0_newspaper.base.bundle",
+            "kind": "TEX",
+            "resource": "3d89a766",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "三处德文标题可读，保留尚未可靠辨认的报纸正文。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\40.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "9085ab9d87178612af578b8108d7a412abaad45f4c238a636c391defcca2997a",
+      "region_id": "confirmed-9085ab9d87178612-0",
+      "box": [
+        441.084,
+        116.4,
+        504.63,
+        136.2
+      ],
+      "sources": [
+        {
+          "path": "episode4_0_platform.base.bundle--TEX-3466ee24-0000.png",
+          "file_sha256": "3ce1a27d5d0bd6ec85d41719f9628560f456614ed4ff02ccce34895313fa6f1c",
+          "image_id": "9085ab9d87178612af578b8108d7a412abaad45f4c238a636c391defcca2997a",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode4_0_platform.base.bundle",
+            "kind": "TEX",
+            "resource": "3466ee24",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\b68b4b8ad5390dd6f90aa5d2094492a158ff723baf5b2f1fe0ca7e2eba341eec\\50.png",
+        "package_hash": "c5b58d0f1263ae2bbf13acdee190b25e9f3c6ebd2d1b998df397d3eec0292de4"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "2ada3b973bd11eff9b6e8b1bcd654d704a8bd0b35542f6cb8ef0aa5943ccf69b",
+      "region_id": "confirmed-2ada3b973bd11eff-0",
+      "box": [
+        43.788,
+        75.9,
+        186.9,
+        141.0
+      ],
+      "sources": [
+        {
+          "path": "episode4_1_theo1_lecturehall.base.bundle--TEX-e9779726-0000.png",
+          "file_sha256": "26b9fb5dfa2d5a02391d99c61270b44f85cdab99bf9c0d2a60d5c2dea7e2139f",
+          "image_id": "2ada3b973bd11eff9b6e8b1bcd654d704a8bd0b35542f6cb8ef0aa5943ccf69b",
+          "width": 534,
+          "height": 300,
+          "provenance": {
+            "bundle": "episode4_1_theo1_lecturehall.base.bundle",
+            "kind": "TEX",
+            "resource": "e9779726",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "左页大写手写句可读，其他手写字和细节仍需逐段核对。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\76.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-0",
+      "box": [
+        213.066,
+        34.2,
+        336.954,
+        59.4
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-1",
+      "box": [
+        217.872,
+        63.9,
+        325.74,
+        79.2
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-2",
+      "box": [
+        200.784,
+        97.2,
+        340.158,
+        110.7
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-3",
+      "box": [
+        195.978,
+        140.4,
+        336.954,
+        154.8
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-4",
+      "box": [
+        185.832,
+        172.8,
+        339.09,
+        189.0
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-5",
+      "box": [
+        247.242,
+        225.9,
+        276.078,
+        240.3
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-6",
+      "box": [
+        239.766,
+        260.1,
+        270.738,
+        271.8
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-7",
+      "box": [
+        215.202,
+        306.9,
+        299.04,
+        322.2
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-8",
+      "box": [
+        97.188,
+        333.0,
+        203.988,
+        349.2
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-9",
+      "box": [
+        272.874,
+        344.7,
+        377.004,
+        360.0
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 44,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-10",
+      "box": [
+        181.026,
+        385.2,
+        310.254,
+        405.0
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 45,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-11",
+      "box": [
+        156.996,
+        417.6,
+        332.148,
+        440.1
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 46,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-12",
+      "box": [
+        176.754,
+        471.6,
+        299.04,
+        491.4
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 47,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-13",
+      "box": [
+        174.084,
+        506.7,
+        284.088,
+        523.8
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 48,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-14",
+      "box": [
+        129.762,
+        585.0,
+        207.192,
+        596.7
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 49,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-15",
+      "box": [
+        270.738,
+        585.0,
+        404.238,
+        597.6
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 50,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-16",
+      "box": [
+        113.208,
+        650.7,
+        210.93,
+        664.2
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 51,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-17",
+      "box": [
+        279.816,
+        650.7,
+        404.772,
+        665.1
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 52,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-18",
+      "box": [
+        107.868,
+        720.9,
+        218.94,
+        735.3
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 53,
+      "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+      "region_id": "confirmed-b8f0a77ce2bda02e-19",
+      "box": [
+        304.914,
+        720.0,
+        393.024,
+        735.3
+      ],
+      "sources": [
+        {
+          "path": "episode4_3_credits.base.bundle--TEX-0f1605f3-0000.png",
+          "file_sha256": "e446c1057432133380845c3a478ef5e0399c75e64d2edb990320a16855253589",
+          "image_id": "b8f0a77ce2bda02edc11c1a5afedb1dc540b05f820c7ca70eb94a72bb9207c4e",
+          "width": 534,
+          "height": 900,
+          "provenance": {
+            "bundle": "episode4_3_credits.base.bundle",
+            "kind": "TEX",
+            "resource": "0f1605f3",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "片尾画面转写标题与职能，实体署名、机构名和图标视为原画署名而保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\55.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 54,
+      "image_id": "f15c86adb7bf9d89ffc43c28c6e395dd240c9f4618eb63d4f00de564f9e05364",
+      "region_id": "confirmed-f15c86adb7bf9d89-0",
+      "box": [
+        4.508,
+        5.25,
+        41.86,
+        38.808
+      ],
+      "sources": [
+        {
+          "path": "global_entities.base.bundle--TEX-a726f93c-0000.png",
+          "file_sha256": "c1196ed1d50662130dff2b396b2d5a0ec90032e98007f86365299c59ba9783e2",
+          "image_id": "f15c86adb7bf9d89ffc43c28c6e395dd240c9f4618eb63d4f00de564f9e05364",
+          "width": 46,
+          "height": 42,
+          "provenance": {
+            "bundle": "global_entities.base.bundle",
+            "kind": "TEX",
+            "resource": "a726f93c",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\82.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 55,
+      "image_id": "f0ec50098c30e4492f8295d6178eafeba61b1a2f8d51f07abbb2b2e894f50822",
+      "region_id": "confirmed-f0ec50098c30e449-0",
+      "box": [
+        244.53,
+        57.96,
+        492.024,
+        120.704
+      ],
+      "sources": [
+        {
+          "path": "ingame_options.base.bundle--TEX-15b8b99b-0000.png",
+          "file_sha256": "4a51467d67be8fdd9409e2b09cd5b8cb19e9afb6317e9b61d865fe6686c7eed5",
+          "image_id": "f0ec50098c30e4492f8295d6178eafeba61b1a2f8d51f07abbb2b2e894f50822",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "ingame_options.base.bundle",
+            "kind": "TEX",
+            "resource": "15b8b99b",
+            "frame": 0
+          }
+        },
+        {
+          "path": "ingame_options.en.bundle--TEX-15b8b99b-0000.png",
+          "file_sha256": "4a51467d67be8fdd9409e2b09cd5b8cb19e9afb6317e9b61d865fe6686c7eed5",
+          "image_id": "f0ec50098c30e4492f8295d6178eafeba61b1a2f8d51f07abbb2b2e894f50822",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "ingame_options.en.bundle",
+            "kind": "TEX",
+            "resource": "15b8b99b",
+            "frame": 0
+          }
+        },
+        {
+          "path": "pause_screen.base.bundle--TEX-15b8b99b-0000.png",
+          "file_sha256": "4a51467d67be8fdd9409e2b09cd5b8cb19e9afb6317e9b61d865fe6686c7eed5",
+          "image_id": "f0ec50098c30e4492f8295d6178eafeba61b1a2f8d51f07abbb2b2e894f50822",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "pause_screen.base.bundle",
+            "kind": "TEX",
+            "resource": "15b8b99b",
+            "frame": 0
+          }
+        },
+        {
+          "path": "pause_screen.en.bundle--TEX-15b8b99b-0000.png",
+          "file_sha256": "4a51467d67be8fdd9409e2b09cd5b8cb19e9afb6317e9b61d865fe6686c7eed5",
+          "image_id": "f0ec50098c30e4492f8295d6178eafeba61b1a2f8d51f07abbb2b2e894f50822",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "pause_screen.en.bundle",
+            "kind": "TEX",
+            "resource": "15b8b99b",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\97.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "3f8eaf03224f47c9eb69a1a7681b540c68d34e3bec96f8abe64efceb968b2c7d",
+      "region_id": "confirmed-3f8eaf03224f47c9-0",
+      "box": [
+        65.964,
+        5.252,
+        168.256,
+        32.724
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode1.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "a4b276d40db219e97145b59a55bed7aeb4bffad09c589ceebacfb042aba458b0",
+          "image_id": "3f8eaf03224f47c9eb69a1a7681b540c68d34e3bec96f8abe64efceb968b2c7d",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode1.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-8003a93c-0000.png",
+          "file_sha256": "a4b276d40db219e97145b59a55bed7aeb4bffad09c589ceebacfb042aba458b0",
+          "image_id": "3f8eaf03224f47c9eb69a1a7681b540c68d34e3bec96f8abe64efceb968b2c7d",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "8003a93c",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\4.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 56,
+      "image_id": "3f8eaf03224f47c9eb69a1a7681b540c68d34e3bec96f8abe64efceb968b2c7d",
+      "region_id": "confirmed-3f8eaf03224f47c9-1",
+      "box": [
+        46.605,
+        44.238,
+        191.2,
+        83.527
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode1.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "a4b276d40db219e97145b59a55bed7aeb4bffad09c589ceebacfb042aba458b0",
+          "image_id": "3f8eaf03224f47c9eb69a1a7681b540c68d34e3bec96f8abe64efceb968b2c7d",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode1.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-8003a93c-0000.png",
+          "file_sha256": "a4b276d40db219e97145b59a55bed7aeb4bffad09c589ceebacfb042aba458b0",
+          "image_id": "3f8eaf03224f47c9eb69a1a7681b540c68d34e3bec96f8abe64efceb968b2c7d",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "8003a93c",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\4.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 57,
+      "image_id": "d4418301bd33076c01e79d7d550e0a262cf81ef0036ff054a153b2f8987551bf",
+      "region_id": "confirmed-d4418301bd33076c-0",
+      "box": [
+        16.302,
+        57.96,
+        713.583,
+        120.704
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode1.base.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "4020d31aac5652ff62e4952dfaf4e8acc6a3b48a633b6e6cc5d926089ac5feaa",
+          "image_id": "d4418301bd33076c01e79d7d550e0a262cf81ef0036ff054a153b2f8987551bf",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode1.base.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode2.base.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "4020d31aac5652ff62e4952dfaf4e8acc6a3b48a633b6e6cc5d926089ac5feaa",
+          "image_id": "d4418301bd33076c01e79d7d550e0a262cf81ef0036ff054a153b2f8987551bf",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode2.base.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode3.base.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "4020d31aac5652ff62e4952dfaf4e8acc6a3b48a633b6e6cc5d926089ac5feaa",
+          "image_id": "d4418301bd33076c01e79d7d550e0a262cf81ef0036ff054a153b2f8987551bf",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode3.base.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode4.base.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "4020d31aac5652ff62e4952dfaf4e8acc6a3b48a633b6e6cc5d926089ac5feaa",
+          "image_id": "d4418301bd33076c01e79d7d550e0a262cf81ef0036ff054a153b2f8987551bf",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode4.base.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\96.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 58,
+      "image_id": "cdd9a6fe07d17c1bb84b3b15a078f290ddcc8a78a57c9b2b233852d0d1148f93",
+      "region_id": "confirmed-cdd9a6fe07d17c1b-0",
+      "box": [
+        165.984,
+        57.96,
+        570.57,
+        120.704
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode1.en.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "a3f010ffdd0d12d22aebf3baa41a39f94068946f8c4bd2e5b22a61a1ae903d9c",
+          "image_id": "cdd9a6fe07d17c1bb84b3b15a078f290ddcc8a78a57c9b2b233852d0d1148f93",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode1.en.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode2.en.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "a3f010ffdd0d12d22aebf3baa41a39f94068946f8c4bd2e5b22a61a1ae903d9c",
+          "image_id": "cdd9a6fe07d17c1bb84b3b15a078f290ddcc8a78a57c9b2b233852d0d1148f93",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode2.en.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode3.en.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "a3f010ffdd0d12d22aebf3baa41a39f94068946f8c4bd2e5b22a61a1ae903d9c",
+          "image_id": "cdd9a6fe07d17c1bb84b3b15a078f290ddcc8a78a57c9b2b233852d0d1148f93",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode3.en.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_decisions_episode4.en.bundle--TEX-4de7df7e-0000.png",
+          "file_sha256": "a3f010ffdd0d12d22aebf3baa41a39f94068946f8c4bd2e5b22a61a1ae903d9c",
+          "image_id": "cdd9a6fe07d17c1bb84b3b15a078f290ddcc8a78a57c9b2b233852d0d1148f93",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode4.en.bundle",
+            "kind": "TEX",
+            "resource": "4de7df7e",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\95.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "f7d438916e1eb18516e24ae81588fd364ec59dc45d91d1a35a15f198a5978dfc",
+      "region_id": "confirmed-f7d438916e1eb185-0",
+      "box": [
+        65.964,
+        5.05,
+        169.212,
+        32.825
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode2.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "851ca53acac3d3dcd621320dde178019d48835a4fe6649332dc18ec8c34a556e",
+          "image_id": "f7d438916e1eb18516e24ae81588fd364ec59dc45d91d1a35a15f198a5978dfc",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode2.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-220ad45f-0000.png",
+          "file_sha256": "851ca53acac3d3dcd621320dde178019d48835a4fe6649332dc18ec8c34a556e",
+          "image_id": "f7d438916e1eb18516e24ae81588fd364ec59dc45d91d1a35a15f198a5978dfc",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "220ad45f",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\85.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 59,
+      "image_id": "f7d438916e1eb18516e24ae81588fd364ec59dc45d91d1a35a15f198a5978dfc",
+      "region_id": "confirmed-f7d438916e1eb185-1",
+      "box": [
+        12.667,
+        42.925,
+        224.421,
+        88.375
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode2.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "851ca53acac3d3dcd621320dde178019d48835a4fe6649332dc18ec8c34a556e",
+          "image_id": "f7d438916e1eb18516e24ae81588fd364ec59dc45d91d1a35a15f198a5978dfc",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode2.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-220ad45f-0000.png",
+          "file_sha256": "851ca53acac3d3dcd621320dde178019d48835a4fe6649332dc18ec8c34a556e",
+          "image_id": "f7d438916e1eb18516e24ae81588fd364ec59dc45d91d1a35a15f198a5978dfc",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "220ad45f",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\85.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "07e38c0f0364689d54d9bf34edb9f1ce2bb21b643d43877136b684ee694aff34",
+      "region_id": "confirmed-07e38c0f0364689d-0",
+      "box": [
+        64.53,
+        5.555,
+        174.47,
+        34.037
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode3.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "32ff8a4d197324ad25a7a2097abe72288079566341c4c00ed9cb3b82fbbf7b55",
+          "image_id": "07e38c0f0364689d54d9bf34edb9f1ce2bb21b643d43877136b684ee694aff34",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode3.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-2d80b51e-0000.png",
+          "file_sha256": "32ff8a4d197324ad25a7a2097abe72288079566341c4c00ed9cb3b82fbbf7b55",
+          "image_id": "07e38c0f0364689d54d9bf34edb9f1ce2bb21b643d43877136b684ee694aff34",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "2d80b51e",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在原图上可辨认的标题或标牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\9.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    },
+    {
+      "csv_row": 60,
+      "image_id": "07e38c0f0364689d54d9bf34edb9f1ce2bb21b643d43877136b684ee694aff34",
+      "region_id": "confirmed-07e38c0f0364689d-1",
+      "box": [
+        10.755,
+        42.42,
+        224.182,
+        83.224
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode3.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "32ff8a4d197324ad25a7a2097abe72288079566341c4c00ed9cb3b82fbbf7b55",
+          "image_id": "07e38c0f0364689d54d9bf34edb9f1ce2bb21b643d43877136b684ee694aff34",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode3.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-2d80b51e-0000.png",
+          "file_sha256": "32ff8a4d197324ad25a7a2097abe72288079566341c4c00ed9cb3b82fbbf7b55",
+          "image_id": "07e38c0f0364689d54d9bf34edb9f1ce2bb21b643d43877136b684ee694aff34",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "2d80b51e",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在原图上可辨认的标题或标牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\9.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "28c75f55bf9a35c6184c2693697cde68af0175011d2c350a1e8f42468e00e157",
+      "region_id": "confirmed-28c75f55bf9a35c6-0",
+      "box": [
+        64.291,
+        5.757,
+        169.929,
+        32.926
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode4.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "3ffd5b05d590cee820cbc138eb0e1bafaebe5a0074c5b423cbee088f96df1832",
+          "image_id": "28c75f55bf9a35c6184c2693697cde68af0175011d2c350a1e8f42468e00e157",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode4.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-a93320c1-0000.png",
+          "file_sha256": "3ffd5b05d590cee820cbc138eb0e1bafaebe5a0074c5b423cbee088f96df1832",
+          "image_id": "28c75f55bf9a35c6184c2693697cde68af0175011d2c350a1e8f42468e00e157",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "a93320c1",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\92.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 61,
+      "image_id": "28c75f55bf9a35c6184c2693697cde68af0175011d2c350a1e8f42468e00e157",
+      "region_id": "confirmed-28c75f55bf9a35c6-1",
+      "box": [
+        38.718,
+        43.834,
+        186.898,
+        85.547
+      ],
+      "sources": [
+        {
+          "path": "main_menu_decisions_episode4.base.bundle--TEX-11bd3cbf-0000.png",
+          "file_sha256": "3ffd5b05d590cee820cbc138eb0e1bafaebe5a0074c5b423cbee088f96df1832",
+          "image_id": "28c75f55bf9a35c6184c2693697cde68af0175011d2c350a1e8f42468e00e157",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_decisions_episode4.base.bundle",
+            "kind": "TEX",
+            "resource": "11bd3cbf",
+            "frame": 0
+          }
+        },
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-a93320c1-0000.png",
+          "file_sha256": "3ffd5b05d590cee820cbc138eb0e1bafaebe5a0074c5b423cbee088f96df1832",
+          "image_id": "28c75f55bf9a35c6184c2693697cde68af0175011d2c350a1e8f42468e00e157",
+          "width": 239,
+          "height": 101,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "a93320c1",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\92.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "11cfdd78b9993a6334fd98066f4a25335d12725854a28e630fdf4fb4d4f0ae46",
+      "region_id": "confirmed-11cfdd78b9993a63-0",
+      "box": [
+        0.0,
+        0.0,
+        197.0,
+        196.0
+      ],
+      "sources": [
+        {
+          "path": "main_menu_episode_selection.base.bundle--TEX-f8e88adb-0000.png",
+          "file_sha256": "aae9ba3969a32f8d8d932278d99c5a59303bc1254a6d0b28bbded442c5cfcbe7",
+          "image_id": "11cfdd78b9993a6334fd98066f4a25335d12725854a28e630fdf4fb4d4f0ae46",
+          "width": 197,
+          "height": 196,
+          "provenance": {
+            "bundle": "main_menu_episode_selection.base.bundle",
+            "kind": "TEX",
+            "resource": "f8e88adb",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在原图上可辨认的标题或标牌文字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\27.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    },
+    {
+      "csv_row": 62,
+      "image_id": "b7750fac62ba37e394c29ce2590089fb42e99499daf7f18e808036ef2ac60af6",
+      "region_id": "confirmed-b7750fac62ba37e3-0",
+      "box": [
+        168.207,
+        57.96,
+        569.829,
+        120.704
+      ],
+      "sources": [
+        {
+          "path": "main_menu_options.base.bundle--TEX-45c2c583-0000.png",
+          "file_sha256": "c3eb6020db840773f6639fd5b064bb663cf1160f69fb7e5383dc390db152b74d",
+          "image_id": "b7750fac62ba37e394c29ce2590089fb42e99499daf7f18e808036ef2ac60af6",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_options.base.bundle",
+            "kind": "TEX",
+            "resource": "45c2c583",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\94.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 63,
+      "image_id": "3511ce57230178cbac9d4181e6b2c1bb3d5310c89b9f334cbe8cdc0201ce8f7f",
+      "region_id": "confirmed-3511ce57230178cb-0",
+      "box": [
+        198.588,
+        57.96,
+        539.448,
+        120.704
+      ],
+      "sources": [
+        {
+          "path": "main_menu_options.en.bundle--TEX-45c2c583-0000.png",
+          "file_sha256": "8cb8c7437368a9018f650dfcc2bee9f84bf11513dec129a8214aa69c4b110985",
+          "image_id": "3511ce57230178cbac9d4181e6b2c1bb3d5310c89b9f334cbe8cdc0201ce8f7f",
+          "width": 741,
+          "height": 184,
+          "provenance": {
+            "bundle": "main_menu_options.en.bundle",
+            "kind": "TEX",
+            "resource": "45c2c583",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在放大图上可辨认并定位标题、招牌或标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\9a160637b78b3a8c02dc9e74e05765ee8859d3143f0c931fc3bc27227df6c15b\\93.png",
+        "package_hash": "43eca3b4c42e17adac61b533b4a5eadc8ac56ca502cdfee6947e2030dbccc694"
+      }
+    },
+    {
+      "csv_row": 64,
+      "image_id": "3379a22cfeba6987ac84ddf0ef711c95611ce1c08f6afa176652e8b7b3643d04",
+      "region_id": "confirmed-3379a22cfeba6987-0",
+      "box": [
+        737.28,
+        529.92,
+        1296.384,
+        720.384
+      ],
+      "sources": [
+        {
+          "path": "splash_screen.base.bundle--TEX-c0a4c247-0000.png",
+          "file_sha256": "f53488ffb26944d1ffe87c9b6de8d09ee2305f9f148550395b1bf473696bb287",
+          "image_id": "3379a22cfeba6987ac84ddf0ef711c95611ce1c08f6afa176652e8b7b3643d04",
+          "width": 2048,
+          "height": 1536,
+          "provenance": {
+            "bundle": "splash_screen.base.bundle",
+            "kind": "TEX",
+            "resource": "c0a4c247",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "启动画面有发行商和引擎标志的英文名称。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\98.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "3379a22cfeba6987ac84ddf0ef711c95611ce1c08f6afa176652e8b7b3643d04",
+      "region_id": "confirmed-3379a22cfeba6987-1",
+      "box": [
+        845.824,
+        1162.752,
+        1175.552,
+        1268.736
+      ],
+      "sources": [
+        {
+          "path": "splash_screen.base.bundle--TEX-c0a4c247-0000.png",
+          "file_sha256": "f53488ffb26944d1ffe87c9b6de8d09ee2305f9f148550395b1bf473696bb287",
+          "image_id": "3379a22cfeba6987ac84ddf0ef711c95611ce1c08f6afa176652e8b7b3643d04",
+          "width": 2048,
+          "height": 1536,
+          "provenance": {
+            "bundle": "splash_screen.base.bundle",
+            "kind": "TEX",
+            "resource": "c0a4c247",
+            "frame": 0
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "启动画面有发行商和引擎标志的英文名称。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex",
+        "evidence": "tiered\\agent\\2183d7badc6ffee8743242ad8fa1520bf43f0555cfe6dadd0656622212edffbb\\98.png",
+        "package_hash": "11d03f98855fe29674419908c70ad895ff3da8468af790c9e33ccbaedb8bba68"
+      }
+    }
+  ],
+  "scan_hash": "1a163047c555ec3e5463585e4bede389d28f2b969a0e21f8b4337089f2d0bd2f",
+  "plan_hash": "e677a7f17dec356b1c8c98bec71c0ec1352dfec61d57a2ca3d6f0bff94788906",
+  "unresolved_image_ids": [
+    "0809be4f0d7846b80153f8d432801d7f8c80741ac05ab691627064af1103facb",
+    "0a7629f412c87cfc3a30c99140f194f66928cd29ae4da05270804306a44f5337",
+    "0f7f0f30f554b0e9399089b4bf3d6d49937abd72f4b946c39f2fdcbd5095ee26",
+    "14f5d8231b3d7f1319f78a66520c98f363d05d9bf404552124c8d734f3c78d50",
+    "152a48416208dabb6749036cabea09740de9c6dbc3c2e2e0f618fdbd72441088",
+    "15c935aaf519f1bce7ce54ceedf92953aa5b8f29e0006c37dbe2413f8fed55d6",
+    "1693a90a3b6c7101f66b7074e4dbaaf634877672e2e4af44a9c4880c9bc6b262",
+    "16b9cb73e489cca59e55c023dbda795459a27402fb5874806d701be5d2389458",
+    "1b15e660afc1cb64727df61643c9b3ab7fd16efbe3e6583ecad122b3e1aabc8c",
+    "1c7e9cab74dc272044190294afaf1a9e88f66bb0a57c9dcb00560b677017a144",
+    "1d3fed1b0f7999719b556eb45b250629b626450ca073cd0f896950b3e623c126",
+    "26b396f292c5e464c010f634484f571ac563ce199c428a69669492b6588f7256",
+    "29bf8175f75dfdc2784335c35d99c143ba83ea200f57d769b7dac10447c4fd89",
+    "2ada3b973bd11eff9b6e8b1bcd654d704a8bd0b35542f6cb8ef0aa5943ccf69b",
+    "2bb3761752d451cbc115cd7d636a3b139fe5e5e4f2bd46f97cc952a48708648a",
+    "2bd7b76c6896d8529b444329733fe303bb765cc45f85941405145ad685704b55",
+    "2f5804cb8450c0ea104c7c61207dfb155d45c53d09a8f4b84d3d8b190008fb89",
+    "2f9771385f586c368549dc7d5442a864df27b249f9b25f666159dff939e3d87e",
+    "2ffa7ebfa2d810022a5843fefee9f55511fcb1d22b2ebb46096b1358b2aaab84",
+    "34d6c003cf0e47426e614fdd9baf947dd0508fe6f5163aaa452f8b2dafd80c80",
+    "36c4490e0f01860c9b6de7a3800026d5cbd8fd7b4a3ef2c3a972ed41fb4d4e73",
+    "39a40a90156d24bf0e7035b98b36f571becb7635164060f104a35b5bf8f58344",
+    "3a72e9c1581966f6490e3a1b0e22c15dbd01148ebdc48ca09ed03e0f53eb96e5",
+    "43202f67bc4872f36ddad030f16e9eed36d4b575381a81ee4bf9c00868dca98e",
+    "4b480c52fa7e0e8864cc122ae4b02755c58cd0256cf095732df345c35936835e",
+    "50b18f0f70e0fc3732bcf22faad35957d9fe29009798aaae1c081f668b9da1f9",
+    "51b80c6a9d003325dea6d3cd29b18e60b1b268bff60bb80c6f1d16a4f5f69e1a",
+    "51f29e48933f0047a9eb10881f7ee6c967a9290f7b77454b46f131abecdd3197",
+    "54df92de567e95a4ed6dc84c643bea78673c7df91253001142ae27ae1679f98a",
+    "5704543ce97565f05f3ead95ff6253bb13f986e1c211427c9fda8660caaf9ea2",
+    "5a7b4717122793958315e12313ffa9f5db2550e3716b188362deb37a8f596553",
+    "5c440ffaa4412fa0e152a7fd3dd3eb924b097c1b6e04dd71e241bb8b7d751bd7",
+    "61c2ea0b5897af878d5921f1becee5684a13c1bbb58dba49f32093c3a0480ea8",
+    "6238af6ba41b2b9cde8ade9ebe1ff4591f2f8c0be2622b9e3352f5a211f7e2a7",
+    "655e1c6e3681a1a40e384f5335ed1572bf267cb778399cc95ed893f4c064b779",
+    "695b83782c7f79a6a98c64b6dff712e472b71437f52a1e4071184b2a38a5ff84",
+    "6c6b0186a191f813f7eda45d1a212bdfc66c229acc0aeab56cd4e01c1a30e5b7",
+    "7241544b8e8e328db7b5e2a72126350b566f2425bfcbc54bb03783e19e7acc2a",
+    "753a3a7e5596c783d1bee032ca88f81922bf65948f842955fc1def8db7a88d54",
+    "79d888773edb4be3348f7ad1a7791bb0291304ed5b7fa8b71e5ad388e580ff9d",
+    "7f3927aae93d478a4159addacbccbe0b4fd6126a65adc8b2f98e66a982e8b4f9",
+    "80dbbc3c1c2dd50014543f328cd5da4eb24b6d271d2271956af03f45111e1ba1",
+    "85ac081f53c38af3703adb24e8f4049a4d7f1d4269a5d236c452371d6d7fd4b0",
+    "86f6ce588405d62714dbe25554bc485597c99d5c52a77dd80269af89f52bf19f",
+    "87294fd6397eb09f5a73660a9e516f4a7d9318eef9412c9dbf0e28b93592f7c8",
+    "889926686c39c6bcfcdbd0d637a2f8a349080bab6b40a1572f7cb38bf499948b",
+    "9428bfbb6b9200529c119f436350a448901bed4ee65344d31071b211076c6719",
+    "95480f87fb9cc027006513a1615bd8a0deb53ca1507b462f4c370d87973bfb51",
+    "9dee11e11f8e1c74b7319463ebdf1e54d1ec235afe21b9963377743606788593",
+    "9e43e4cea32aad27a5314ab8caee6ea6f80c258854d7260a581160ca88cb6c72",
+    "a68ec616b0b46438354baeec9882d8d7616acad6b652e1fcfe4fdae51bbcfe14",
+    "a6ce56788901bfcf6ce32726006832f623a8db9db0317a1f88ed55c4fa5d1340",
+    "a8cf628126071890def08942c5af0cc92cbda76af27df84451948db19fad7173",
+    "ab9394189fc6c24db6a3f14bbb2c95be5a4463af01fd2dad8028b1c6ad00eab6",
+    "abb140ec95becafb5f106779925655de2ccbbbc06b63595bc51ed62db731fb6d",
+    "ac41b674f9024fa195e46c6e3176af1d9ed7b529528bdd2fc33dbd734d443448",
+    "adccc9c5218f59a3ce719bd84562efb865cbe827b0a64572db727fb34412ded8",
+    "ae16289cd6cf51017f9d73def00957ceecd1fce347397bcd881f4dcac5b4f316",
+    "b112d04ca3fc442bf476d673c414903269fea751fb9d051fa3a858dfba3eaeef",
+    "b84894515720e146c79f7303690f8b6f2c2ec38655e59f4f551de25582b9e73f",
+    "bdd111b99b45db8102697c8f76c438b6484baa90ceacd57b03eed39e320e081f",
+    "bf123fc6461dc3b3dd60593fa4c88855aedf4f642bd8e29331f76d68fc440907",
+    "c140e3a92b4edca4107f1b6bb02f80d6d5a744419e2518c8ee80d30959c812b2",
+    "c4827a5127db5fa793518f8a4181b61215b38e1adc716995f8a02c69c7345096",
+    "c537f49a7a721ec4870f14e3ed7b3018803e565fe186294a6209eb91c393e7a3",
+    "ce32115cc279b206d9b4d59755cffc4a1138a4a03c9466b605e9ee5abcb91a0e",
+    "d098b39dc5565bd1fc388789d8d113f935c1b51da11b5ea99d4e05db337d8cf3",
+    "d142967eea1bf4c5683f3e94552555a8031503b278b3f9f033d7b5098bb629ff",
+    "d411ca1cec452ba741ef62e69e87340fce80a5ee90844ffc09141b296f46adf7",
+    "d8c921c085c83cc063f00fdef75993a5f4b22b748a218089c6684a50d254bcc6",
+    "dc3e63e29e61df0f3d1140a137b47485f5276decc6500135bfab7fb04637e6b5",
+    "ddeca8152aa9d19b551098512dfe7cc4baaf207a469d013e37fc8a52cb88dcb5",
+    "de8400eed3dc6b5096868133817c0622c6d39e9435ec9f7a69a99cb7dea270d8",
+    "e01864611fb01c1ac0f508eeace494d0320804215d15b4b4a118f3faba480ad7",
+    "e9bba37a9d72d15acaa5ef82f9da7e138020df9700c646672b26a88dc8761405",
+    "ec124b1486bdf6694e2f96f74ed5a5773e4027eafebcd22094207545243bb36b",
+    "ef852eff16b4836e65a76caf37082756ebf3f9e01ca42a0e94032d8f68b1e6a4",
+    "f0e5b8eaffc8729cc6fc1f5b85f7e1f8f0af4e35949ce2a35fc96ca567fe7a35",
+    "f7694d5f3556ba46e242398f650a9dedd4c67b878b1e884587dfb356f8501c5e",
+    "fbee95867f662d91b38538f13bd60ee1c12556901d10d2717436b67031ebc7a5"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}

@@ -1,0 +1,36 @@
+# 游戏目录（目录联接/junction，指向外部游戏安装目录，不纳入版本控制）
+/Game/
+
+# 备份与中间产物
+*.bak
+*.bak0000
+*.tmp
+/ImageText/work/images/
+/ImageText/work/cache/
+/ImageText/work/tiered/qwen/
+/ImageText/exported/
+/ImageText/work/
+/ImageText/calibration.png
+/ImageText/provenance.json
+/Analysis/
+/TranslateFiles/state/
+/TranslateFiles/source/
+/TranslateFiles/cache/
+/TranslateFiles/backups/
+/TranslateFiles/api/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统/编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+/the-lions-song_text.csv
+/Dispatch/Files/
+/Dispatch/*.zip
+/Dispatch/Artwork/official-*

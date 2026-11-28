@@ -1,0 +1,17 @@
+{
+  "exported_frames": 10469,
+  "unique_images": 8632,
+  "ocr_regions": 13823,
+  "ocr_model": "PP-OCRv6 medium CUDA",
+  "qwen_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "qwen_routed": 510,
+  "qwen_findings": 507,
+  "visual_decisions": {
+    "visual_confirmed_no_text": 388,
+    "agent_visual_confirmed": 38,
+    "unreadable": 74
+  },
+  "source_rows": 64,
+  "source_positions": 78,
+  "unresolved_images": 80
+}

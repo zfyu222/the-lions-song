@@ -1,0 +1,6 @@
+# Acceptance and build manifests bind these inputs by SHA-256.
+/the-lions-song*.csv -text
+/the-lions-song*.mapping.json -text
+/TranslateFiles/glossary/**/glossary_reviewed.json -text
+/TranslateFiles/reports/final_validation.json -text
+/TranslateFiles/reports/build691_install_manifest.json -text

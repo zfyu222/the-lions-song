@@ -1,0 +1,102 @@
+{
+  "script": "latin",
+  "seed": 42,
+  "images": {
+    "episode4_0_newspaper.base.bundle--TEX-3d89a766-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode1.base.bundle--TEX-11bd3cbf-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode1.base.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode1.en.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode2.base.bundle--TEX-11bd3cbf-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode2.base.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode2.en.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode3.base.bundle--TEX-11bd3cbf-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode3.base.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode3.en.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode4.base.bundle--TEX-11bd3cbf-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode4.base.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_decisions_episode4.en.bundle--TEX-6ebc2db3-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_episode_selection.base.bundle--TEX-2d80b51e-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_options.base.bundle--TEX-45c2c583-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    },
+    "main_menu_options.en.bundle--TEX-45c2c583-0000.png": {
+      "known_text": true,
+      "risks": [
+        "art"
+      ]
+    }
+  }
+}
