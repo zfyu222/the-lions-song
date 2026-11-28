@@ -1,7 +1,6 @@
-"""Install a validated Epic Build 691 payload while saving original bundles."""
+"""Install a validated localization payload while saving original bundles."""
 
 import argparse
-import csv
 import json
 import os
 import shutil
@@ -9,7 +8,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from repack import BUILD_EXE_SHA256, PROJECT, sha256
+from repack import PROJECT, SUPPORTED_BUILDS, sha256
 
 
 def copy_verified(source, target, expected):
@@ -25,11 +24,14 @@ def copy_verified(source, target, expected):
         temp.unlink(missing_ok=True)
 
 
-def require_game_closed():
-    result = subprocess.run(["tasklist", "/FI", "IMAGENAME eq TLS.exe", "/FO", "CSV", "/NH"],
-                            check=True, capture_output=True, text=True, errors="replace")
-    if any(row and row[0].casefold() == "tls.exe" for row in csv.reader(result.stdout.splitlines())):
+def require_game_closed(game):
+    result = subprocess.run(
+        ["powershell.exe", "-NoProfile", "-Command",
+         "if (Get-Process TLS -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $env:TLS_SYNC_EXE }) { exit 7 }"],
+        env={**os.environ, "TLS_SYNC_EXE": str(game / "TLS.exe")}, check=False)
+    if result.returncode == 7:
         raise RuntimeError("Close The Lion’s Song before installing the patch.")
+    result.check_returncode()
 
 
 def main():
@@ -43,10 +45,11 @@ def main():
     if backup.is_relative_to(game) or payload.is_relative_to(game) or backup == payload:
         raise ValueError("Choose separate payload and backup directories outside the game")
     manifest = json.loads((payload / "BUILD_MANIFEST.json").read_text(encoding="utf-8"))
-    if (manifest.get("schema") != 1 or manifest.get("build") != 691
-            or manifest.get("exe_sha256") != BUILD_EXE_SHA256
-            or sha256(game / "TLS.exe") != BUILD_EXE_SHA256):
-        raise ValueError("The payload and game must match Epic Windows Build 691")
+    exe_sha256 = sha256(game / "TLS.exe")
+    if (manifest.get("schema") != 1 or exe_sha256 not in SUPPORTED_BUILDS
+            or manifest.get("build") != SUPPORTED_BUILDS[exe_sha256]
+            or manifest.get("exe_sha256") != exe_sha256):
+        raise ValueError("The payload and game must match the same supported build")
 
     previous_dir = args.previous_payload.resolve() if args.previous_payload else None
     previous_files = {}
@@ -55,7 +58,7 @@ def main():
             raise ValueError("Choose a separate previous payload directory outside the game")
         previous = json.loads((previous_dir / "BUILD_MANIFEST.json").read_text(encoding="utf-8"))
         if any(previous.get(key) != manifest[key] for key in ("schema", "build", "exe_sha256")):
-            raise ValueError("Previous payload must match the same Epic build")
+            raise ValueError("Previous payload must match the same game build")
         previous_files = {row["name"]: row for row in previous["files"]}
         if len(previous_files) != len(previous["files"]):
             raise ValueError("Repeated targets in previous payload")
@@ -89,12 +92,12 @@ def main():
         print(f"Verified {len(seen)} installed bundles")
         return
 
-    require_game_closed()
+    require_game_closed(game)
     backup.mkdir(parents=True, exist_ok=True)
     for _, target, saved, original, _, _, _ in pending:
         if not saved.exists():
             copy_verified(target, saved, original)
-    require_game_closed()
+    require_game_closed(game)
 
     applied = []
     try:

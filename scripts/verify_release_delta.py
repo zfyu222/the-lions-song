@@ -44,7 +44,13 @@ def main():
         for path, sha in sums.items():
             require(digest(game / path) == sha, f"Archive checksum mismatch: {path}")
         manifest = json.loads((game / "PATCH_MANIFEST.json").read_text(encoding="utf-8"))
-        files = manifest["files"]
+        if "variants" in manifest:
+            exe_hash = digest(args.exe)
+            variant, = [v for v in manifest["variants"] if v["exe_sha256"] == exe_hash]
+            files = variant["files"]
+            print(f'Verifying {variant["id"]} Build {variant["build"]}', flush=True)
+        else:
+            files = manifest["files"]
         require(all(row["path"] not in members and row["archive_path"].endswith(".vcdiff")
                     and sums[row["archive_path"]] == row["delta_sha256"] for row in files),
                 "Unexpected game resource in player archive")

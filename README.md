@@ -6,7 +6,7 @@
 - 原名：The Lion’s Song
 - 中文名：狮子之歌
 - 开发商：Mi’pu’mi Games GmbH（亦为发行商）
-- 发行平台：Epic Games Store、Steam 等；本项目针对 Epic Windows 版 Build 691（Assets / Code / GameData / Tools 15453）
+- 发行平台：Epic Games Store、Steam 等。本项目支持 Epic Windows Build 691 和 Steam Windows 游戏 Build 683（Steam BuildID 4624467）。
 - 引擎：Molecule Engine，使用独立 .bundle 资源；具体版本待核实
 - 原语言：以英语为提取源。Steam 资料另列德语、法语、意大利语、西班牙语、俄语与巴西葡萄牙语
 
@@ -70,6 +70,8 @@
 - 部署时逐个核对 99 个游戏内资源包、构建载荷和原件备份的 SHA-256。正式文件及原件哈希见 [Build 691 清单](TranslateFiles/reports/build691_install_manifest.json)。
 - 初版由 `main_menu_global.base.bundle` 中字体资源 `0x1942d907` 扩至 4096×4096 触发启动崩溃，退出码为 `0xC0000005`。逐个替换主菜单字体重现故障。修正版重新排布增补字形，将图集限制在 2048×4096，保留原字形和完整字符覆盖。隔离副本和正式安装均启动通过，已在正式安装确认中文主菜单、四章标题贴图及菜单按钮显示。
 - 通过 Epic 或原 `TLS.exe` 启动。汉化使用游戏的英语语言槽。若当前使用其他语言，可在游戏内切换至 English（英语）。
+- Steam 第一章安装的 12,606 条原文、资源定位及图片清单的 59 个引用与 Epic 版一致。两个平台共用正文译文和 33 张已验收成图，分别按各自的原件生成差分。
+- Steam 版已部署到本机 Steam 库，从 Steam 启动实测中文主菜单和章节标题。该账户仅拥有第一章，后续章节按 Steam 授权显示。原件备份位于 `Analysis/originals-steam683/`，见 [Steam Build 683 安装清单](TranslateFiles/reports/build683_install_manifest.json)。
 
 ## 已知问题
 
@@ -80,17 +82,21 @@
 - 2026-11-26 - 初始化汉化项目工作区（start-translate skill）
 - 2026-11-27 - 正文和贴图通过验收，已部署 Epic Build 691 本机测试版。
 - 2026-11-28 - 修复字库导致的启动崩溃，部署修正版并实测中文主菜单。
+- 2026-11-28 - 复用 1.0 译文和图片，加入 Steam Build 683 适配并生成双平台 1.1。
 
 ## 对外发布
 
-- [GitHub Releases](https://github.com/zfyu222/the-lions-song/releases/) 提供 `狮子之歌_子非鱼汉化1.0.zip`。适用于 Epic Games Store Windows Build 691，沿用原 `TLS.exe`。
-- ZIP 使用 Xdelta 3.2.2 差分，包含 99 个资源差分、安装和卸载入口、校验表及玩家说明。隔离回放已验证中文与空格路径、新装、重复安装、升级模拟、卸载、损坏差分和不匹配原件。工程载荷基线见 [Build 691 安装清单](TranslateFiles/reports/build691_install_manifest.json)。
-- [发布配置](Dispatch/release_config.json) 记录本游戏的下载说明。发布封面位于 [Dispatch/Artwork/title.png](Dispatch/Artwork/title.png)，参考 [Mi’pu’mi Games 官方合集宣传图](https://www.lionssonggame.com/wallpapers/wallpaper_season_th.jpg)。
+- [v1.1 双平台补丁](https://github.com/zfyu222/the-lions-song/releases/tag/v1.1) 适用于 Epic Windows Build 691 和 Steam Windows Build 683（Steam BuildID 4624467）。[v1.0](https://github.com/zfyu222/the-lions-song/releases/tag/v1.0) 适用于 Epic Windows Build 691。
+- ZIP 使用 Xdelta 3.2.2 差分，附安装和卸载入口、校验表及玩家说明。两个平台各回填 99 个资源包。已在两版隔离副本验证新装、重复安装、卸载及错误原件拒绝，并用实际 v1.0 ZIP 回放 Epic 的覆盖升级。载荷基线见 [Epic 清单](TranslateFiles/reports/build691_install_manifest.json) 和 [Steam 清单](TranslateFiles/reports/build683_install_manifest.json)。
+- [发布配置](Dispatch/release_config.json) 记录本游戏的下载说明。发布封面位于 [Dispatch/Artwork/title.jpg](Dispatch/Artwork/title.jpg)，参考 [Mi’pu’mi Games 官方合集宣传图](https://www.lionssonggame.com/wallpapers/wallpaper_season_th.jpg)。
 
 ## 重建与验证
+
+- `狮子之歌_子非鱼汉化1.1.zip` 的安装入口根据 EXE 哈希选择 Epic 或 Steam 载荷，共用相同的差分。见 [1.1 双平台构建配置](Dispatch/release_config-v1.1.json)。
 
 - 将本仓库检出到 [StaticHanHua](https://github.com/zfyu222/StaticHanHua) 的 `Projects/the-lions-song`。开发环境使用 Python 3.12、Pillow、lz4、fontTools，以及该工作区的 `Tools/localization` 和 `Tools/image_text`。准备 Epic Windows Build 691 原版副本和 [Noto Serif SC](https://github.com/notofonts/noto-cjk) 变体字体。
 - [正文译文](the-lions-song_text_translated.csv)与[正文资源映射](the-lions-song_text.mapping.json)按同一行序维护。在项目目录以 `python scripts/extract.py --game <原版目录> text` 生成原文 CSV。对正式原文和译文，[文本导出验收](TranslateFiles/reports/final_validation.json)记录了 SHA-256。
 - [图片译文](the-lions-song_images_text_translated.csv)及[图片定位](the-lions-song_images_text.mapping.json)记录图中文字和画面坐标。以 `python scripts/extract.py --game <原版目录> images` 导出原图，使用工作区的图片文字工具重新排版及验收。编辑重建需要自己的正式贴图清单及成图。公开仓库保存可编辑译文、定位以及 [回填脚本](scripts/repack.py)；初版成图的本地中间产物不随工程分发。
 - 在项目目录用 `python scripts/repack.py --game <原版目录> --translated the-lions-song_text_translated.csv --validation TranslateFiles/reports/final_validation.json --font <字体路径> --image-manifest <已验收贴图清单> --out <新输出目录>` 重建。只检验正文时可省略 `--image-manifest`，该输出没有图片汉化。
 - [发布构建脚本](scripts/build_release_delta.py)使用原件备份、已验收全量载荷、清单与官方 Xdelta 3.2.2。使用工作区翻译环境运行脚本的 `--help` 查看输入参数。下载的发布包可以直接用 [隔离验证脚本](scripts/verify_release_delta.py) 与自有原版验证，或用包内安装器在原版副本重建 99 个正式资源包。
+- 双平台 ZIP 构建在 Epic 参数之外指定 `--steam-payload` 和 `--steam-originals`。用两版原 EXE 和各自的备份分别运行隔离验证脚本。

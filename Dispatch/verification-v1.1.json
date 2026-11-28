@@ -1,0 +1,22 @@
+{
+  "version": "1.1",
+  "archive": "狮子之歌_子非鱼汉化1.1.zip",
+  "archive_sha256": "1453b0cb5603e5ff347a2f051aa84c0ba74fcfba75e5bf607b416425a1df529c",
+  "distinct_deltas": 134,
+  "payloads": {
+    "epic": {
+      "build": 691,
+      "resources": 99,
+      "archive_and_install_replay": "passed",
+      "main_menu": "observed"
+    },
+    "steam": {
+      "build": 683,
+      "resources": 99,
+      "archive_and_install_replay": "passed",
+      "main_menu": "observed"
+    }
+  },
+  "epic_v1.0_to_v1.1_upgrade_and_uninstall": "passed",
+  "steam_episode_2_to_4_gameplay": "pending"
+}

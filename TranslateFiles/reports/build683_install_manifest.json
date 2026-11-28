@@ -1,0 +1,505 @@
+{
+  "schema": 1,
+  "build": 683,
+  "exe_sha256": "745ecce83e11c1f3e15dcdc4398fc4f3481aca05a56ba5e6afa51c770d35218d",
+  "text_sha256": "760647e2e7b43ea69e23039127dafb23bbef04f9d936ebed86f615a72aae7d32",
+  "records": 12606,
+  "image_manifest_sha256": "81b4a3eec2624f4bb772a0bfb4f88ee7f2a814c85452dff26f7df324d67efd1d",
+  "files": [
+    {
+      "name": "Alphonse.en.bundle",
+      "original_sha256": "2cb613a4bcbe283ae3dff934e0672f230d63f5f3c5be2fe8cab551b9eb566a88",
+      "patched_sha256": "d8d083fa6486bdbf212ae575cb86b4c424d7af4805046d9fc26dbe19738375b3"
+    },
+    {
+      "name": "Emil.en.bundle",
+      "original_sha256": "8186adcc7b8a449b1966b4ceb7cd481367bd88092831bd5c32515efe9ed0acc3",
+      "patched_sha256": "dd1e57c68a962a013e528051be9c93cbc68cf7581a963d4635619670a839090e"
+    },
+    {
+      "name": "Grete.en.bundle",
+      "original_sha256": "efbb62e8f7e5afa990bc0778caa55b99d98cc9e106b64792fe751e530580c31a",
+      "patched_sha256": "1e7cb06ce00b2e449e80e3b6f996a6b9dc2a1feeb6e84813860b2c4fdafe36f7"
+    },
+    {
+      "name": "Joseph.en.bundle",
+      "original_sha256": "8672c3eede4b3ce725a175d79a6a963a20f3cba43df91a1c8935439acdf4ea53",
+      "patched_sha256": "d5933a125b1a4c20d0ea1e5cb24f297d129a61a213f8ca2f94c8b882b6ebb730"
+    },
+    {
+      "name": "Klimt.en.bundle",
+      "original_sha256": "ded228216f5ea657f56d6d226ff46bb92ec7644f2bf73c618dbdffd58214493e",
+      "patched_sha256": "77be546fbd37f80c0fbb844fd6541ded3ce279283ed9e9e072e9f311e53c5159"
+    },
+    {
+      "name": "Maitre.en.bundle",
+      "original_sha256": "a4a22a382fb62fcac1ca9a376de01d2050948d5ad9cb0b77c8daf02158c0021c",
+      "patched_sha256": "c21f0fc13b4bc26e062442e1ed239fbbfbe37ac1ddb890f31f353b6319b54447"
+    },
+    {
+      "name": "Moritz.en.bundle",
+      "original_sha256": "ae66d91fcf4652131c2e9712b47054cca876258470555e88f35c5d3637b338af",
+      "patched_sha256": "efd2612dd21c82d514d433f1b59d43e82295a3909fb8289f560f43c41665f82e"
+    },
+    {
+      "name": "Thernhardt.en.bundle",
+      "original_sha256": "8a7a875d81f91ab9f43b43958508430b2b0e194afb71dd09813553b618fdf8dd",
+      "patched_sha256": "b230b8c51d2d3fcef3f141a6e647fa1d115df4d109e4f4fcb9f5d56fdfae32e5"
+    },
+    {
+      "name": "Waiter.en.bundle",
+      "original_sha256": "c231a2c136961edb3967c567e301f30bcd6492138a14a12634d1434f05cdaee9",
+      "patched_sha256": "4ae1463fa1e141431bc2107e211ddde8c5db0e8208182c6d00a2d81a9ded007d"
+    },
+    {
+      "name": "all_autosave_screen.en.bundle",
+      "original_sha256": "983a3f611f37dbb48e5b6e3d4b131c6ed42140596ea3cecb60a3b8c92ed10b31",
+      "patched_sha256": "7ca9a59f889a59c88b71728d7f5305cc03640212ab73e6af906c1c47be1b1cc8"
+    },
+    {
+      "name": "all_newgame_warning.base.bundle",
+      "original_sha256": "4a34c9a7f870e39ec920a5aa9d6999e47b0d27ee55a6819ba3c6e54d0dd49f9a",
+      "patched_sha256": "43274fe88d4748d74c2443d9e422a2400ccb6809ae82079498ba3281f831503f"
+    },
+    {
+      "name": "all_newgame_warning.en.bundle",
+      "original_sha256": "1b03060a893e799bde651b5c8d74b4c168556ab2a63ba3947365e9c43e9ddeda",
+      "patched_sha256": "fcd44eaa8f05e1e4bddf427e7361bf33e4d47d47c17188b6c98be52fde225464"
+    },
+    {
+      "name": "closed_captions_notifier.en.bundle",
+      "original_sha256": "e56dc2007a1a64343d4443d8a4bda37bc07a0434fb42f2bf42709dcd026567fb",
+      "patched_sha256": "0f37bede4bca02b45301b6dd1d3cc768d7ce2e9140c3afc72da89389c05b81ed"
+    },
+    {
+      "name": "connections.base.bundle",
+      "original_sha256": "5830adaba27b892e177bd3aa6cb58348de616104487d6725a9df3d35da6a6d9d",
+      "patched_sha256": "912eb070203f2ebe4a7005c3de3656c598f081f8bf00fd719ab9e5b3e3704d5c"
+    },
+    {
+      "name": "connections.en.bundle",
+      "original_sha256": "5162d1391a5d8dad79933a19f4e31bd2265898fd37f4780768d751a9cd4621a5",
+      "patched_sha256": "96d7315d6529a4a1f609f7793f52e0e84645f7926e11acb5f0530ed13357b863"
+    },
+    {
+      "name": "connections_ep1.base.bundle",
+      "original_sha256": "843cfea2b75253aec2cf8cd7452686621c7a943167aed537c3c9c4cc12994b30",
+      "patched_sha256": "0380070fe66dc1d77a0eb3bd2ba35749373e74a663c2ecea8f45c7133a9443ab"
+    },
+    {
+      "name": "connections_ep2.base.bundle",
+      "original_sha256": "8e3c4d82741da7d434a1eb69f0d1f49c81333f4d32e9f3c56e7a9fb60f9ebd1a",
+      "patched_sha256": "7a6985e71a8d3f56f56ffe62d2bbea1e19b4228520746fef12133028ee5cbe5c"
+    },
+    {
+      "name": "connections_ep3.base.bundle",
+      "original_sha256": "e1fe78966b0a277fe73c45feb1875d6791aac1eabe7a5ec543fad65dc0a50142",
+      "patched_sha256": "f35fafafb66ae0750129fe3558eb2d9054d6e0a2646c91495b678f4ff50d3f66"
+    },
+    {
+      "name": "connections_ep4.base.bundle",
+      "original_sha256": "621b8a699d072b9aef78443e2e2a92d906f7fb5e72e14beeda30f335df2f3b75",
+      "patched_sha256": "c2e1c79662b8c51d436069f8b8ff0228c936457bbf92899ee21f991fca4f3d15"
+    },
+    {
+      "name": "connectivity_screen.base.bundle",
+      "original_sha256": "9c7de05889f3c04f718d0a3d0335409b5f51cd8c424038c2c8b211a72334261f",
+      "patched_sha256": "bb6d656274f9f012efaf0ac4d96730dd690abddb35ae3b20a30386f0876102da"
+    },
+    {
+      "name": "connectivity_screen.en.bundle",
+      "original_sha256": "e2fa352a3d1cc044f987a2748a6c08792349fc6f3d269d4ae5169d54df5e775a",
+      "patched_sha256": "b8b9d52f072f5f870a7dc4743844b2793a0523b9b9165e2ca76e76431a3b9169"
+    },
+    {
+      "name": "crossover_cafe.base.bundle",
+      "original_sha256": "e46b33fd8e4b7d2341e49eb47bb7b6f574801174e3b50cd5cf7057e9a51d2be7",
+      "patched_sha256": "74d091aa3658106ef8c0c6b7b66f80577a82eb293bd722534cfb6497e1a5f444"
+    },
+    {
+      "name": "crossover_cafe.en.bundle",
+      "original_sha256": "092160ace48e74ac09ab6911508ca7e0d7a419e75d96d30f951bdfe66682420f",
+      "patched_sha256": "9047a55283a90e1824d7f491770a8864a6874b5e8074108b74637dbe18a47f37"
+    },
+    {
+      "name": "crossover_map.base.bundle",
+      "original_sha256": "f8f28450bab6c3ffe318cb53f5d6aaf6272ef5467ea72174f1b987341cfe3797",
+      "patched_sha256": "953a3055fb9e0377671d23cb44c624a6fcab4e91acd44d142d12e9d85ab8d619"
+    },
+    {
+      "name": "crossover_market.en.bundle",
+      "original_sha256": "70ad57d3d64c638077e054848ac74c16f2afe29a910d46f6db342c6b8d7cdca5",
+      "patched_sha256": "5ff610e82a337be6fb689bb1987ba7c897ffc1b5ce8ce21bf145c8439d6ecd37"
+    },
+    {
+      "name": "crossover_sidestreet.base.bundle",
+      "original_sha256": "0a703b25811886714df7d80164a5d9cfb6ef916fcc77ded7337936328cefd037",
+      "patched_sha256": "83da73dfc10e8e4519e4d58c4b685ff187188809580ad84450fe3fe14264e4b5"
+    },
+    {
+      "name": "crossover_train.en.bundle",
+      "original_sha256": "398ebd34aec7a99008735cada079e9ea204bc71519976898c477e83ffa7c9856",
+      "patched_sha256": "632ef8787de4d8a495e7f7e37e1398e23e1dccc1672d3a8ddf9e7705905f1c10"
+    },
+    {
+      "name": "episode1_cabin_exterior.en.bundle",
+      "original_sha256": "607edfd2e539735ce86874a2b212d0c5c5f53ac7cef4fcf1d047c0bd2c55ab8c",
+      "patched_sha256": "185e8f521fa51f841a64301ad6fa825aa36e081dee1fd0e5a664fc8357863e41"
+    },
+    {
+      "name": "episode1_cabin_interior.en.bundle",
+      "original_sha256": "707f66eee5cb6779e5d43304da9e6619fd4ac8e4ede9e2ba1585672ec1605c98",
+      "patched_sha256": "8be9e1a05c2686b07b12cfb7aa5259d6ba79312a9b8a65b4e3189b706bda7a78"
+    },
+    {
+      "name": "episode1_credits.base.bundle",
+      "original_sha256": "af56b0c94550ed03de9dc8ed9edd22b31452a11110afd7aa49498a75499c79cb",
+      "patched_sha256": "270591bef855643c4c63a576eca5025e7e7afb384d5cf0099264fe04d2a0225e"
+    },
+    {
+      "name": "episode1_dream_bed.en.bundle",
+      "original_sha256": "0180e9cfce45dcf622f3f66786c22ba2659e78e6bd0f69097e59d37a13f71c43",
+      "patched_sha256": "17687b5e1fda4a0d4eb1891b683b0b1803984931631decf7135b6ab74af26c24"
+    },
+    {
+      "name": "episode1_dream_well.en.bundle",
+      "original_sha256": "c3186ef95baf9d3b3f08c99a9963407230f5c007592463426139b562a2504e9c",
+      "patched_sha256": "558ef35ef3c884b2494087c1f619bc1c51735e7d4aec8532733aca7b94003f0e"
+    },
+    {
+      "name": "episode1_office.en.bundle",
+      "original_sha256": "e1102ea8a08f800f8fc6de86cea8ee33f29a43a6fac11e6842d702ed1cb12c6d",
+      "patched_sha256": "199c36e52d12a347c78af94548df058e4e4e6ff71ed2174802e1aa48d45a8def"
+    },
+    {
+      "name": "episode1_overlook.base.bundle",
+      "original_sha256": "4ff5117a8afa8c77ff54aefd1f0450e67be89e4e228f91accb5d32af54122c3d",
+      "patched_sha256": "f91eb30dfad61bfc84e4544cc31466af15c90a785c238df2da435fbd531513b8"
+    },
+    {
+      "name": "episode1_overlook.en.bundle",
+      "original_sha256": "c00c5900d28a53196496ec2630d3ad0c73838dcbeb32fa80ec86001bf5374826",
+      "patched_sha256": "39bc6504fa25d7db57c15bb28a926c83675db0535df9205f456c9fd053074b2e"
+    },
+    {
+      "name": "episode2_credits.base.bundle",
+      "original_sha256": "f4b5066b220889de3f3339b11dec8afd6025bc69f68c1404049d1b4a2268557e",
+      "patched_sha256": "21d90a6a9e8e1dba0b396953c36f0ce5a621ae5c234660cf8076e0ea7077d74e"
+    },
+    {
+      "name": "episode2_finale.en.bundle",
+      "original_sha256": "3d88498ac4a8691538840d18dc3d0729fc227aef3b5e1e62fb5bbf35429faed2",
+      "patched_sha256": "c5cfd244ea6f37510b1f163cab5d08c205c42d980142fa92fc359631519ff5b6"
+    },
+    {
+      "name": "episode2_map.en.bundle",
+      "original_sha256": "2a356b37787b2d3fe5299aad33bd985a1bcd0d4de8e475e59a4b190334daa95d",
+      "patched_sha256": "0c1a16d0fa52c62b69cd78a4c122162c62b324add1d4af561bee0cfd22cf4954"
+    },
+    {
+      "name": "episode2_salon.en.bundle",
+      "original_sha256": "6dac599a5704431566536b4a8c595592f1847e246b0066592a8c46f8e1a12226",
+      "patched_sha256": "68255e08b07ea85c8f76c5cf8aad2505da19c930464d5aadb1293baa8b0eb7df"
+    },
+    {
+      "name": "episode2_salon_phase0.base.bundle",
+      "original_sha256": "033b7d5d0d66b50f9e64342dfd52fd8222c959d3117e80310d1581b9882bdda0",
+      "patched_sha256": "ae9911eea36414541bc28855d0d81d31570cc4bf9adaff6e3e6ed09e3162d5e2"
+    },
+    {
+      "name": "episode2_workshop.en.bundle",
+      "original_sha256": "878139ebfc561bf1b424dcf2ad7549edcb126966bc3f91e08cd6b4fe8feee0d5",
+      "patched_sha256": "8442bc4e4fcd2765148b3c25c95c11794049438a9f09915d0ea35dcb9cd27b1d"
+    },
+    {
+      "name": "episode2_workshop_ending.en.bundle",
+      "original_sha256": "83870a249aadc16b39cbd3a62473cf2ed8ba011c53a9c6947ac2587cb7b4878b",
+      "patched_sha256": "2417e31c3ea268e76215ce842b5ac3d771e80b8be42f8bb9c8fbe05424f385ca"
+    },
+    {
+      "name": "episode3_2_cafe.base.bundle",
+      "original_sha256": "d3749d07680765f77aff4b3bd1b407ac45b1ff9a7b4744a114328470c360c15b",
+      "patched_sha256": "be3e9f214bd294fde01d2bca3d1d255ac506925ac8cc46252387dbefe55d6791"
+    },
+    {
+      "name": "episode3_apartment.en.bundle",
+      "original_sha256": "1d53c72035892b66aaad892ccb4f1c96e7095c9a20d8fcf808a889ff0cf310f3",
+      "patched_sha256": "b0cbd8307af2061a36abda3428529df5a57b3fbe7953cc349f1796f77146908a"
+    },
+    {
+      "name": "episode3_cafe.en.bundle",
+      "original_sha256": "1ec46b4476975a579a2964e4b740c2245eff4936dfe73ba1f74fa265c54f8613",
+      "patched_sha256": "881ed3a3f933a470d85e2c79b2107d4f4cebd91aa520e8b04ed50a0f2030cd18"
+    },
+    {
+      "name": "episode3_credits.base.bundle",
+      "original_sha256": "e353c0aff304e59b00d26763b7349e9b2a200a9e6effcac1305410fa286f481e",
+      "patched_sha256": "7d0f830cb5aac3e267531aac2d381d8dd1e65359a76a81423211821a48e3b01b"
+    },
+    {
+      "name": "episode3_epilogue.en.bundle",
+      "original_sha256": "2035fc694c9f37fdb6443db507deeee7acea9b1f23a7e56a015b79d99f785b2a",
+      "patched_sha256": "a1767f648496df8b0e743455b99aa027b2b3778162409ccf0c579b4fa1fc93af"
+    },
+    {
+      "name": "episode3_intro_stairwell.base.bundle",
+      "original_sha256": "2ad74a634d4f58413bd4a4481a26fd44a6349ae56b48607f80051cb5369c1f48",
+      "patched_sha256": "e5cfdc3a1e71202dbdcf2917e399ec5a93af7b380bf0a3d5506ede0848a6644e"
+    },
+    {
+      "name": "episode3_library.en.bundle",
+      "original_sha256": "2748c17d65e4e51fd6501504fcb1e8ae3194decc86ba266d0fd281be76b54792",
+      "patched_sha256": "1b94a75df82f57357fceda82a7f12371d26ee679683c20fcb1af8f715c1a8cae"
+    },
+    {
+      "name": "episode3_map.en.bundle",
+      "original_sha256": "a31730cc2220bbe83f47536d06d7019f7a875515b9d64912ccc51ffaf0c015dd",
+      "patched_sha256": "370def782d523fa38b34f8f9c29791916835ecef3e85870a643950aa971a715c"
+    },
+    {
+      "name": "episode3_market.en.bundle",
+      "original_sha256": "109c4e23b8ae84903a147da6b64b524b4ff93b16bb31d3d1ac215a16fc5790ca",
+      "patched_sha256": "091a792672ca54dea9f5988209c2e3d6b5605d0923028afca0bee1ebc5ae71f2"
+    },
+    {
+      "name": "episode3_radius.en.bundle",
+      "original_sha256": "26dfc1e300666e66463c0758237ee45eddb78b30fa5abc953dfb4fda1343d724",
+      "patched_sha256": "88ca61335fc897283c74b37af41e1c2a5670c34e085b2e1a2b7dc458b100f0f8"
+    },
+    {
+      "name": "episode3_staircase.base.bundle",
+      "original_sha256": "b578330df158458b90846196505eb8ddbfe408e52577f2a27fa3a84ee8f20d4d",
+      "patched_sha256": "b25be99a478e56ff97540cc3f5e4dfefe288bd908e2130c346f230570e069971"
+    },
+    {
+      "name": "episode3_staircase.en.bundle",
+      "original_sha256": "47f704e22950de36cc85595516e75997697718fe0e5c7c8160d3cf50e0bc1b6a",
+      "patched_sha256": "dd66d00a3d65f269aacc3fff8592290f6af5422bb33518682d4964abc9e8d36a"
+    },
+    {
+      "name": "episode3_wardrobe.en.bundle",
+      "original_sha256": "65d7c3f59a660008db267a8d014fa461c2afa2c8b7577db5b685fbbbf827ae87",
+      "patched_sha256": "07a56f96412a3ed192724ecbdaffc3fc1932821199c80b54949117640d15329a"
+    },
+    {
+      "name": "episode3_wawra.base.bundle",
+      "original_sha256": "27e09dde5a01aa482732095af59c80fc88e440fa59dfe7819a7c5553ddcf2303",
+      "patched_sha256": "7f4bb1017e142d02b2750e02fb151cc4b0ad69f73bb0b3e62bcbc84008940346"
+    },
+    {
+      "name": "episode3_wawra1.en.bundle",
+      "original_sha256": "dcae093de761f3558703d1b1c15fe644bd7bdade2b9febf7f23b80d5369ffd3c",
+      "patched_sha256": "a5a2e3bd76e7e67c76c5ece864582185db0a4dd155da789e1a7d703c5b039160"
+    },
+    {
+      "name": "episode4_0_aisle.base.bundle",
+      "original_sha256": "7a5dfa9551e41680935cff16713082777d9c184b1d3eba526748e4afe8c1e687",
+      "patched_sha256": "3957693e713787804172f5ae6f5bd6f312a663fd4e95515d9c8f7f7ec3235a6f"
+    },
+    {
+      "name": "episode4_0_compartment.base.bundle",
+      "original_sha256": "7d038639276eaf3a64accecb63477335c69c59459ffa5014c7c5e547d3ee8498",
+      "patched_sha256": "866cfafff07ad7f9df77a8234e703ca02f28e4800426ecfaf8ea621a5a5f7376"
+    },
+    {
+      "name": "episode4_0_newspaper.base.bundle",
+      "original_sha256": "01c756eb4e52e83e68b4fe9927840f866446c93c7c0a06f3462254b4719de746",
+      "patched_sha256": "5cade2e4d19429bc4f84ad28445ab307e084308c7068af75cea90cdd73a250b0"
+    },
+    {
+      "name": "episode4_0_newspaper.en.bundle",
+      "original_sha256": "41739e8ac640bbdcbebd0ac25a76306feefa3606fb1b2b4d6ecb891f84de2a98",
+      "patched_sha256": "93c9a2bf9d4d0f61d87379d89742b45387ab7e568328ce31f72e53950469ec06"
+    },
+    {
+      "name": "episode4_0_platform.base.bundle",
+      "original_sha256": "d6cd7fcece3b609f08c242c2d30d9e1613890e2041d6cd38e49006a3d053bcd9",
+      "patched_sha256": "02cfe8fef1a2ecbb053130697f42a51997e23684268370d059aeb7e4e803fcbd"
+    },
+    {
+      "name": "episode4_0_platform.en.bundle",
+      "original_sha256": "815b342369293767541d34108cdc136ffb2f892d03879985fb773fd07448ccae",
+      "patched_sha256": "2ae6c6de3f69eef65644cdddbd50b93c9f969d7eacec707a375c57070edef769"
+    },
+    {
+      "name": "episode4_1_otto1_inn.en.bundle",
+      "original_sha256": "5b49488495e58133cb1050dce72023582bec8a00bc9e895bab08505631be162d",
+      "patched_sha256": "f168b6505f34ebd3f59cf2116f026d696829532b72fdd78fa86ca27a579d6e9c"
+    },
+    {
+      "name": "episode4_1_otto2_countryside.en.bundle",
+      "original_sha256": "b1dd6a7bb76532839a0a97dabddedc329249dc7c006359a2c9bafcb70310a225",
+      "patched_sha256": "e9c3ebcf3399f3e3bd01c39ce4c84ff144f468f1e513ae30ca0066e562f2e408"
+    },
+    {
+      "name": "episode4_1_otto3_farmhouse.en.bundle",
+      "original_sha256": "4562a21f73ad7f7c548e4a6da6040672a7ceffa3e6a1ee97bf3b63555c87b474",
+      "patched_sha256": "20fef5ea480a72fb345ea8a6d8656daf6e2237cf4c56cf24d60a9af7bc12c29d"
+    },
+    {
+      "name": "episode4_1_paul1_map.en.bundle",
+      "original_sha256": "b11ecbaaa4cb7db061d000ce96f49495040d3a3b0815f99e8d1aff9df3dcdc3a",
+      "patched_sha256": "6315f6ee29d82504d4970f3eaf0aea34be5247515c276f0a9265915df53dfda2"
+    },
+    {
+      "name": "episode4_1_theo1_lecturehall.base.bundle",
+      "original_sha256": "331809347456f34c94de2db8c526779cd3014d86043f419fce81a0e298af54c2",
+      "patched_sha256": "732a8a7854b806c6f21289fb87bac28f2e079f8f0682d4a62f6913caea57b1ca"
+    },
+    {
+      "name": "episode4_1_theo1_lecturehall.en.bundle",
+      "original_sha256": "55576dcadcc7f608c40496c79a95f5414129a62eab3dbe4aca2d8775a3ef07f7",
+      "patched_sha256": "92f1130f30d8353b20be58a4db4224255d927d8dfab90460b729b39a3795fa49"
+    },
+    {
+      "name": "episode4_1_theo2_cafe.en.bundle",
+      "original_sha256": "d2118e64cbcb10ec51196b1972e57e919f00270ab99df0b50b28852b4f51a3e7",
+      "patched_sha256": "f09ceb7a27053f1993b0f971b8b17f45188643eb366db00c1440d4683f033cc2"
+    },
+    {
+      "name": "episode4_1_theo2_radius.en.bundle",
+      "original_sha256": "e302943d507ed88fe38529f66923beb353748ce3f208a6ba21c1b5a677fe018d",
+      "patched_sha256": "e590aac6c3135f3eddc8a5ca54622509c084f6cea9b5844f9fb865a53b7c6420"
+    },
+    {
+      "name": "episode4_1_theo3_market.en.bundle",
+      "original_sha256": "5b84c53cbf594ab8cd41361493cccf124176666ed1aa8a7638d737ed84040f08",
+      "patched_sha256": "67a821d23bbd42a0ddb4ee255d56b2a9586d360c2a757bc3a7120e1c71393cde"
+    },
+    {
+      "name": "episode4_3_credits.base.bundle",
+      "original_sha256": "c5f7f25ebd3378800f6b4e35e928c8993a6c0ca8138569249602f04417317f7d",
+      "patched_sha256": "8dbdb145bc6d59413573b26f26bf6a6668cfc22f4df5f363799e6a23fda444ed"
+    },
+    {
+      "name": "episode4_3_epilogue.base.bundle",
+      "original_sha256": "302377c95ba58920f6e574f05f3edfff20d7071bc9e74bc3edfccfeb89289424",
+      "patched_sha256": "98627b82136ea5d2ae873fc8a70cd56915b7fcbdbceca4b1b4542de21d9aa802"
+    },
+    {
+      "name": "episode4_stage_aisle.en.bundle",
+      "original_sha256": "5b55f489f04f08390733c0f5d544c782dcbaef671aeddf8ead38932b6e575bd6",
+      "patched_sha256": "37b1951cc83b2b03f1ce5b9d992b784a689977dd5d039f3a745dbc712970a632"
+    },
+    {
+      "name": "episode4_stage_salon.en.bundle",
+      "original_sha256": "1a2d7f3140e065629f3e984a3e0de9db5cbae9502a6f69cf6eb8d9b4f45ed9b8",
+      "patched_sha256": "bc88e3272f48bba0c598c6ddd1f6dcac13b07de33fd0b2797326ee8b2f2598a5"
+    },
+    {
+      "name": "episode4_stage_sidestreet.en.bundle",
+      "original_sha256": "a20d97215f9f809198e8dfa5d573ba381c96f63f0bfa1f52c0de2e4090e5f457",
+      "patched_sha256": "22dbfcd871afdd78bfc0d1bd0400779707d79f0467fd24e7596d45396341e120"
+    },
+    {
+      "name": "global.base.bundle",
+      "original_sha256": "4fabc7b9724b55ce64cf368cfdf3abd44a733f5a7127e0b721f190d15373b8ae",
+      "patched_sha256": "a90ab7a2e7cb3975ab35d987951b6a7fb453491ca1993cbab163db32a5ab7023"
+    },
+    {
+      "name": "global.en.bundle",
+      "original_sha256": "625fb2904f6f44f3ecd5255c109787bfe09a95477c7992cf17cfed373c829101",
+      "patched_sha256": "dcb1301e1f866a4af72762a058e156d8672d0981018dc9aa7d33a54662adfc5f"
+    },
+    {
+      "name": "global_entities.base.bundle",
+      "original_sha256": "c79b75f43c04e9dbda1aba02d825a169e5ab7b92ad0e37ebf5527f31246d7054",
+      "patched_sha256": "23c8b70b412111f4c2b59aca6c1150d94fdae6da15f15d8806aa62c23f15163f"
+    },
+    {
+      "name": "ingame_options.base.bundle",
+      "original_sha256": "269c5716e9a38f1ffbcce130af3ecc33264cc9a443df1d6c1c889489f9065739",
+      "patched_sha256": "d19deca9544826a81454477b0f4dbbe345bf146bb5dc87e9438269a52690133c"
+    },
+    {
+      "name": "ingame_options.en.bundle",
+      "original_sha256": "08bca80d7f13118b6657c002a269be6fe29bfd80d321a159cb4f77fe2994d629",
+      "patched_sha256": "c91bcdbecb9298b1e4e1ebfeab4ba5ce4fc56126b97eb209cd2a3a42ecddf324"
+    },
+    {
+      "name": "main_menu_credits.base.bundle",
+      "original_sha256": "ac3e44f16189bca1a0e0886e70d8ea76010d623a0a2d570e183ead786983690d",
+      "patched_sha256": "d5da502309253e68d316b61374165129f233841ecad0c0ff72675a4a2bf592d9"
+    },
+    {
+      "name": "main_menu_decisions_episode1.base.bundle",
+      "original_sha256": "3cc1ac30cac9dcde63b7f028ca4457165acd502a8a68ec8a7ebc816582d8e8a7",
+      "patched_sha256": "516e486087d4ab39f3c20d0fe275932cf44b6432f1f73361edd3efa5570b069e"
+    },
+    {
+      "name": "main_menu_decisions_episode1.en.bundle",
+      "original_sha256": "774cbe6b058d99fd8f051ae83d406eadd0f2c1837a747d061c525a43e2ac2d84",
+      "patched_sha256": "3bbc03ec595c7dd68e171e3198bde056922af961cbf4e0699dd50abb171a633d"
+    },
+    {
+      "name": "main_menu_decisions_episode2.base.bundle",
+      "original_sha256": "e935aad36522055b922db5c1efe8650ea939c4c58d64b823390b1086e9ec6f8c",
+      "patched_sha256": "cf8f34853ab56f6d028ef35aca17914bc68f809ff3fab650af9a9dbb2d5c62ab"
+    },
+    {
+      "name": "main_menu_decisions_episode2.en.bundle",
+      "original_sha256": "774cbe6b058d99fd8f051ae83d406eadd0f2c1837a747d061c525a43e2ac2d84",
+      "patched_sha256": "f788fa63b92feb95b5e0d239eba25bdc023bbdd86c00ceb943528aaedc60103f"
+    },
+    {
+      "name": "main_menu_decisions_episode3.base.bundle",
+      "original_sha256": "3340eed2cd6368eb02e3b5e8b819f673c1f751ff113d84f39847ca65d5947ee2",
+      "patched_sha256": "ef302a295e459339f24bee4479cf9cf6f0b383b8526d0011de7d8c4746de2b6c"
+    },
+    {
+      "name": "main_menu_decisions_episode3.en.bundle",
+      "original_sha256": "774cbe6b058d99fd8f051ae83d406eadd0f2c1837a747d061c525a43e2ac2d84",
+      "patched_sha256": "c94e3ae0e2a24740bec8ee72ebc06530740496617cdb6fb49d0c51021242e900"
+    },
+    {
+      "name": "main_menu_decisions_episode4.base.bundle",
+      "original_sha256": "b9eef65e486b5a8fa9049da6d23fe23b7770050c4fc69603708a456cad833445",
+      "patched_sha256": "b9cc9c966debedb1d7cb98b07a8e0492798bd44e6b881884b719e7559b7af62b"
+    },
+    {
+      "name": "main_menu_decisions_episode4.en.bundle",
+      "original_sha256": "774cbe6b058d99fd8f051ae83d406eadd0f2c1837a747d061c525a43e2ac2d84",
+      "patched_sha256": "2ddeae8d61f545ea2a035e90752cc3db6c521d0502023935bc854e1e0af14ace"
+    },
+    {
+      "name": "main_menu_episode_selection.base.bundle",
+      "original_sha256": "ec98d3592586496c63b85ebc4dcaa8ca8cceffd01f39704ee8b64fc0bc59de90",
+      "patched_sha256": "d4d547cced6c126e5e97dc5e054324cc7d3c5951d7a68e7120d77e25a35717a9"
+    },
+    {
+      "name": "main_menu_episode_selection.en.bundle",
+      "original_sha256": "eb660e741bdd92613a7798fec7bb6fe6ecb8b359d42e32fd5d2090c6ce16fcef",
+      "patched_sha256": "cff3d46b201b7506e599a0fe1a2bba4d01dec8b495ca57642e760df4442edeaf"
+    },
+    {
+      "name": "main_menu_global.base.bundle",
+      "original_sha256": "85ff026d6169be01a8de557e40a9f729318e2f112b092232034e6e9a5cd0bdb6",
+      "patched_sha256": "38ed950b3a5d10b4b1bcec3549935714969b0e6c56a16febbccc0140fe468e25"
+    },
+    {
+      "name": "main_menu_options.base.bundle",
+      "original_sha256": "a52f45076058febfd3fdba8bfa43ab74166d6745ba5b1c7a5fd7a953b6ed1004",
+      "patched_sha256": "fc206028238c37d7ef96e54d4441d6b1f5df0e83325789d263c41f4658eca3d5"
+    },
+    {
+      "name": "main_menu_options.en.bundle",
+      "original_sha256": "d87fd7fd9ab8244980de1b7d779a02d0ecd6744f817e85ef867706005f76525a",
+      "patched_sha256": "fb1f7727073e266a1d92d2b57ac519423b3533ce40edd9199b8ee137176a7dec"
+    },
+    {
+      "name": "pause_screen.base.bundle",
+      "original_sha256": "40f9cf9ef06b85a306786bc3faa0bc9a8202456f7caf7f0cf0a01bed6da4721c",
+      "patched_sha256": "3342ae022440cadb38b8fd29186720f4dafd3537ff9a88e790e3ab9459d62bbc"
+    },
+    {
+      "name": "pause_screen.en.bundle",
+      "original_sha256": "8cd79062ca24056cf5358598cb338158863a57fd68368500c9b2992fb9d229fd",
+      "patched_sha256": "7b0fe30bb536711bb01654a9f0d6dd9b712ddea788d143ba4439c8439617646f"
+    },
+    {
+      "name": "stage_compartment.en.bundle",
+      "original_sha256": "398ebd34aec7a99008735cada079e9ea204bc71519976898c477e83ffa7c9856",
+      "patched_sha256": "a7a0b9738e8c4a13b1b867bebb69d35938f5ebdd25f6f5a9e3601473c81156ea"
+    }
+  ]
+}

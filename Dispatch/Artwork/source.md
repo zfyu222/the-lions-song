@@ -4,4 +4,4 @@
 
 - [游戏官网](https://www.lionssonggame.com/)
 - [官方参考图](https://www.lionssonggame.com/wallpapers/wallpaper_season_th.jpg)
-- [汉化封面](title.png)
+- [汉化封面](title.jpg)

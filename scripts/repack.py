@@ -23,6 +23,8 @@ FONT_HEADER = struct.Struct("<4sIII4H")
 GLYPH = struct.Struct("<HHHHhhhHH")
 EFFECT = re.compile(r"</>|<[A-Za-z][^<>\n]{0,50}>")
 BUILD_EXE_SHA256 = "22293d70520138d8c7ff2e13979dc74e3643b66a1ca4dda860d4a19daf2f6cc7"
+STEAM_EXE_SHA256 = "745ecce83e11c1f3e15dcdc4398fc4f3481aca05a56ba5e6afa51c770d35218d"
+SUPPORTED_BUILDS = {BUILD_EXE_SHA256: 691, STEAM_EXE_SHA256: 683}
 MAX_FONT_WIDTH = 2048
 MAX_FONT_HEIGHT = 4096
 
@@ -231,8 +233,10 @@ def main():
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     source = PROJECT / f"{PROJECT.name}_text.csv"
-    if sha256(args.game / "TLS.exe") != BUILD_EXE_SHA256:
-        raise ValueError("The game executable does not match Epic Windows Build 691")
+    exe_sha256 = sha256(args.game / "TLS.exe")
+    build = SUPPORTED_BUILDS.get(exe_sha256)
+    if build is None:
+        raise ValueError("Expected Epic Build 691 or Steam Build 683")
     if args.validation:
         report = json.loads(args.validation.read_text(encoding="utf-8"))
         if (report.get("status") != "passed" or report.get("semantic_review") != "full"
@@ -282,7 +286,7 @@ def main():
             files.append({"name": name, "original_sha256": sha256(args.game / name),
                           "patched_sha256": sha256(output)})
     if args.validation:
-        manifest = {"schema": 1, "build": 691, "exe_sha256": BUILD_EXE_SHA256,
+        manifest = {"schema": 1, "build": build, "exe_sha256": exe_sha256,
                     "text_sha256": sha256(args.translated), "records": len(resolver.seen),
                     "image_manifest_sha256": sha256(args.image_manifest) if args.image_manifest else None,
                     "files": files}
